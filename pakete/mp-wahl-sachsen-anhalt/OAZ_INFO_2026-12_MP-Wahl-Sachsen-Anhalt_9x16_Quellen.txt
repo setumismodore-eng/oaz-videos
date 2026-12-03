@@ -1,0 +1,34 @@
+# Quellen · MP-Wahl Sachsen-Anhalt (Stand 03.12.2026)
+
+Vorlage: Ostdeutsche Allgemeine, Sven Versteegen, 02.12.2026 – „Siegmund fehlen drei Stimmen: Das Rätselraten vor der Ministerpräsidentenwahl“ (https://ostdeutscheallgemeine.com/article/sachsen-anhalt-ministerprasidentenwahl-siegmund-cdu-10657871). O+, für diesen Lauf nicht abrufbar; gearbeitet mit den Angaben im Pult und den Quellen unten.
+
+## Geprüft
+
+| Zahl / Aussage | Quelle | Stand |
+| --- | --- | --- |
+| Sitze: AfD **39**, CDU **15**, SPD **8**, Grüne **8**, Linke **8**, BSW **5** = **83** (Summe eigene Zählung der Liste) | Landeswahlleiterin Sachsen-Anhalt, „Gewählte Abgeordnete der Sitzverteilung“, endgültiges amtliches Ergebnis – https://wahlergebnisse.sachsen-anhalt.de/wahlen/lt26/downloads/Sitzverteilung_Abgeordnete_LT_2026.pdf | 06.09.2026 |
+| CDU+SPD+Grüne+Linke = 15+8+8+8 = **39** | eigene Berechnung; Tagesspiegel 02.12.2026 („zusammen wie die AfD 39 Sitze“) | |
+| 1. Wahlgang: gewählt, wer die Stimmen der Mehrheit der Mitglieder erhält → **42** von 83 | Landesverfassung LSA Art. 65 Abs. 2 (Stand 01.06.2026) – https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Rechtsgrundlagen/Gesetze_8.WP/20260601_Landesverfassung_LV1.pdf ; ZDFheute 24.11.2026 | geltendes Recht |
+| Wahl geheim, ohne Aussprache | LV Art. 65 Abs. 1 | |
+| 2. Wahlgang **binnen sieben Tagen**, wieder Mehrheit der Mitglieder | LV Art. 65 Abs. 2 | |
+| Danach Beschluss über vorzeitige Beendigung der Wahlperiode **binnen weiterer 14 Tage**, mit der Mehrheit der Mitglieder (**42**) | LV Art. 65 Abs. 2; ZDFheute 24.11.2026 („42 Stimmen“) | |
+| Ohne Auflösung „unverzüglich“ weiterer Wahlgang: gewählt, wer die Mehrheit der abgegebenen Stimmen erhält | LV Art. 65 Abs. 2 | |
+| Enthaltungen gelten als nicht abgegeben (auch bei Wahlen) | LV Art. 51 Abs. 1, 1a; ZDFheute („Enthaltungen werden dabei nicht mitgezählt“) | |
+| Patt 39:39 → niemand gewählt | ZDFheute 24.11.2026 | |
+| Bleibt die CDU (15) fern, reichen der AfD ihre 39 Stimmen (3. Wahlgang) | ZDFheute 24.11.2026; Stuttgarter Zeitung 13.10.2026 (68 Anwesende, 35 genügen) | |
+| BSW will sich enthalten (eigene Angaben) | ZDFheute 24.11.2026; Tagesspiegel 02.12.2026 | |
+| Wahltermin 08.12.2026 (Dienstag) | WiWo 01.12.2026; Tagesspiegel 02.12.2026 | |
+| Linke hat Eva von Angern nominiert; gemeinsamer überparteilicher Kandidat wird diskutiert, offen | Tagesspiegel 02.12.2026; WiWo 01.12.2026 | |
+| Stimmzettel mit oder ohne „Nein“ nicht entschieden | ZDFheute 24.11.2026 (Verfassungsrechtler Böttner hält „Nein“ für zwingend) | |
+| Ulrich Siegmund ist Kandidat der AfD | Tagesspiegel 02.12.2026 | |
+
+## Eigene Berechnung
+- 83 ÷ 2 → Mehrheit der Mitglieder = 42.
+- 3. Wahlgang ohne CDU: 83 − 15 = 68 Anwesende; AfD 39 gegen höchstens 24 (SPD, Grüne, Linke), BSW enthält sich.
+
+## Nicht im Video
+- AfD-Zweitstimmenanteil 43,79 % (Pult; wahlrecht.de nicht abrufbar, für die Aussage nicht nötig).
+- CDU-Plan, den Saal im ersten (und zweiten) Wahlgang zu verlassen – Stand wechselnd (ZDF: 1. Wahlgang; WiWo: 1. und 2.; Tagesspiegel 2.12.: „nach aktuellem Stand“, Fraktion könnte abrücken). Im Video nur als Rechenbeispiel für den dritten Wahlgang.
+- Bericht über angeblichen Deal einzelner CDU-Abgeordneter (The Pioneer, unbestätigt).
+- Vorverlegung vom 15.12. auf den 08.12. und rechtliche Zweifel daran.
+- Titelbild aus dem Pult (KI-generiert, zeigt eine Wahlkabine der Landtagswahl mit erfundenem Stimmzettel) – passt nicht zur Wahl im Landtag, im Express weggelassen.
