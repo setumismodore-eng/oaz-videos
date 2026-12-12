@@ -1,0 +1,33 @@
+# Frauen im Osten vorn, Männer im Westen. Was der Rentenatlas 2026 zeigt
+
+- Marke: BLZ (Berliner Zeitung)
+- Form: Infografik, Erklärstück, 16:9
+- Dauer: 1:34
+- Datum: 12. Dezember 2026
+- Vorlage: Berliner Zeitung, Oliver Weinlein, 10.12.2026
+- Stimme: KI-generiert (ElevenLabs)
+- Titelbild: KI-generiert
+
+## Kurztitel
+
+Rentenatlas 2026: Frauen im Osten vorn, Männer im Westen
+
+## Beschreibung
+
+Der neue Rentenatlas der Deutschen Rentenversicherung (10.12.2026) zeigt die durchschnittliche Altersrente nach mindestens 35 Versicherungsjahren, brutto, für 2025 nach Ländern. Bei den Frauen liegt Ost-Berlin mit 1.750 Euro vorn, vor Brandenburg (1.609 Euro) und Hamburg (1.595 Euro); am wenigsten bekommen Frauen in Niedersachsen (1.453 Euro). Bei den Männern kippt das Bild: Baden-Württemberg führt mit 2.097 Euro vor Nordrhein-Westfalen und dem Saarland, Schlusslicht ist Mecklenburg-Vorpommern mit 1.741 Euro. Die Lücke zwischen Männern und Frauen beträgt in Ost-Berlin rund 160 Euro, in Baden-Württemberg mehr als 600 Euro. Ein Grund liegt in der DDR: Frauen arbeiteten dort seltener in Teilzeit. Den Vorsprung der Männer im Westen erklärt die Rentenversicherung mit den Löhnen. Bundesweit kommen Frauen auf 1.520 Euro, Männer auf 1.967 Euro. Die Rente wird zudem immer länger bezogen: Frauen 22,2 Jahre, Männer 19,1 Jahre (1975 im Westen: 13,2 und 10,6 Jahre).
+
+## Teaser
+
+1.750 Euro in Ost-Berlin, 1.453 in Niedersachsen: Bei den Frauen liegt der Osten vorn – bei den Männern der Westen.
+
+## Tags
+
+Rente, Rentenatlas, Deutsche Rentenversicherung, Altersrente, Ost-West, Rentenlücke, Gender Pension Gap, Berlin, DDR, Rentenbezugsdauer
+
+## Quellen
+
+Deutsche Rentenversicherung, Rentenatlas 2026 (10.12.2026; Altersrenten ab 35 Versicherungsjahren, brutto, 2025; Rentenbezugsdauer 1975 und 2025) · Berliner Zeitung, 10.12.2026 · eigene Berechnung (Lücken 157 €, 610 €, 447 €)
+
+## Hinweis
+
+Stimme: KI-generiert (ElevenLabs) · Titelbild: KI-generiert · Quellen: Deutsche Rentenversicherung, Rentenatlas 2026; Berliner Zeitung (10.12.2026)
