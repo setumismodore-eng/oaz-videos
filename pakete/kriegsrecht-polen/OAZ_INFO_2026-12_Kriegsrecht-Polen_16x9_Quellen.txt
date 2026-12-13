@@ -1,0 +1,24 @@
+# Quellen – 45 Jahre Kriegsrecht in Polen (Stand 13.12.2026)
+
+Eigene Idee aus dem Video-Pult (Termin 13.12.2026), kein Vorlage-Artikel.
+
+| Zahl / Aussage | Quelle | Stand / Zitat |
+| --- | --- | --- |
+| Kriegsrecht verhängt am 13.12.1981 (WRON, General Jaruzelski) | bpb, Deutschland-Chronik 26.11.1980 · TVN24 | https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131781/26-november-1980/ |
+| Solidarność 9,5 Mio. Mitglieder, Polen 35,9 Mio. Einwohner | bpb, „Vor 45 Jahren: Danziger Abkommen …“, 27.08.2025 | „zählte bereits 9,5 Millionen Mitglieder – die Gesamtbevölkerung Polens lag damals bei 35,9 Millionen“ https://www.bpb.de/kurz-knapp/hintergrund-aktuell/570193/ |
+| (Gegenprobe) „rund zehn Millionen“ von 16 Mio. Werktätigen, Nov. 1980 | bpb, Dieter Bingen 2009 | https://www.bpb.de/themen/europa/polen/40660/vorreiter-des-umbruchs-im-ostblock/ |
+| Danziger Abkommen 31.08.1980 | bpb 2025 (Chronik 1980 nennt 30.08.) | s. o. |
+| rund 70.000 Soldaten, 1.636 Panzer, 2.043 Transporter | IPN, Radosław Szewczyk: „Grudzień ’81 – śmierć w czołgu“ (przystanekhistoria.pl) | https://przystanekhistoria.pl/pa2/teksty/104595,Grudzien-81-smierc-w-czolgu.pdf · https://ipn.gov.pl/pl/historia-z-ipn/195076,Radoslaw-Szewczyk-Grudzien-81-smierc-w-czolgu.pdf – Zahlen von Oliver aus dem IPN-Text vorgegeben (Notiz 13.12.2026); der PDF-Text war aus dem Cloud-Lauf nicht abrufbar. 30.000 Polizisten (TVN24) mangels Primärquelle gestrichen. |
+| erste Nacht: mehr als 3.000 Festgenommene | IPN, 18.12.2006 | „On the first night alone, more than 3 thousand people were detained“ https://eng.ipn.gov.pl/en/news/221,The-IPN-on-the-25th-anniversary-of-introducing-of-the-Martial-Law-in-Poland.html |
+| 10.132 Internierungsbeschlüsse gegen 9.736 Personen (→ „fast 10.000“) | IPN, 18.12.2006 | s. o.; bpb 2025: „Rund 10.000 ihrer Mitglieder wurden verhaftet“ |
+| Wujek, Kattowitz, 16.12.1981: neun Tote | IPN (Nawrocki 2022), gov.pl 2021 | https://eng.ipn.gov.pl/en/news/10029,ARTICLE-by-Karol-Nawrocki-PhD-The-Night-of-Martial-Law.html · https://www.gov.pl/web/cyprus/tanks-against-solidarity |
+| Gesamtzahl der Toten ungeklärt | IPN 2006: „no complete list of fatalities has been compiled to date“; TVN24: „between several dozen and more than one hundred“ | daher keine Zahl im Bild |
+| pass- und visafreier Reiseverkehr DDR–Polen ab 01.01.1972 | bpb, Deutschland-Chronik 1.1.1972 | https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131796/1-januar-1972 |
+| ab 30.10.1980 polizeilich bestätigte Einladung für Privatreisen | bpb (s. o.) · Christian Science Monitor, 30.10.1980 | https://csmonitor.com/1980/1030/103053.html |
+| Honecker schlägt Breschnew am 26.11.1980 „kollektive Hilfsmaßnahmen“ vor; 5.12.1980 Moskau gegen Intervention, Polen bietet Kriegsrecht an | bpb, Deutschland-Chronik 26.11.1980 | s. o. |
+| Aussetzung 31.12.1982, Aufhebung 22.07.1983 | TVN24 · bpb (Bingen 2009: Aufhebung 22.7.1983) | s. o. |
+| Polen 2025 Rang 6 der EU-Volkswirtschaften (BIP 922,9 Mrd. €), Wachstum 3,6 % gegen EU 1,5 % | Eurostat (nama_10_gdp, Euro-Indikatoren BIP Q4 2025); gegengeprüft: Destatis „Europa – Wirtschaft und Finanzen“ (Eurostat-Daten, Stand 01.09.2026: Polen 923 Mrd. €, Rang 6, Wachstum 3,6 %), KSH (Eurostat, März 2026: EU 1,5 %, Polen 3,6 %), Euronews 10.08.2026 | https://www.destatis.de/Europa/EN/Topic/Key-indicators/EconomyFinance.html · https://www.ksh.hu/s/en/experimental-statistics/publications/comparison-of-changes-in-volume-of-gdp-in-eu-member-states-q4-2025-second-estimate · https://de.euronews.com/2026/08/10/polen-schweiz-eu-volkswirtschaft-bip – Eurostat-Datenbank selbst aus dem Cloud-Lauf nicht abrufbar. **Achtung:** Destatis (Sept. 2026) nennt für die EU 1,4 % statt 1,5 % und für Deutschland 4.530 statt 4.470 Mrd. € – „mehr als doppelt so schnell“ gilt in beiden Fällen. Im Final bleibt der Stand März 2026 (Quellenzeile „STAND MÄRZ 2026“), damit BIP-Rangliste und Wachstum aus einem Datenstand stammen. |
+
+## Fotos
+- Panzerkolonne im Winterstadtbild, Kriegsrecht 1981 – Jacek Żołnierkiewicz, gemeinfrei (Wikimedia Commons); nur Titeltafel, nicht im Thumbnail
+- Jaruzelski 1981, Wałęsa 1989, Lenin-Werft Danzig 15.12.1981, Treffen Honecker/Jaruzelski – Imago
