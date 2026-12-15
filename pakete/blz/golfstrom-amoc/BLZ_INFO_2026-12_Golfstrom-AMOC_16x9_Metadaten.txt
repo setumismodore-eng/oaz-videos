@@ -1,0 +1,13 @@
+# Golfstrom/AMOC – Metadaten
+
+| Feld | Wert |
+| --- | --- |
+| Titel | 72 Simulationen, 34 Länder. Wo Europa kälter wird, wenn der Golfstrom schwächelt – und wo nicht. |
+| Marke | BLZ (Infografik im BLZ-Look) |
+| Form | Infografik, 16:9, 1920 × 1080, 25 fps |
+| Dauer | 2:15 |
+| Datum | 16. Dezember 2026 |
+| Ton | ohne Sprecher, Musikbett; Sprechertext als eingebrannte Untertitel |
+| Hinweis | Hinweis: Fassung ohne Sprecher. Das Kontingent für die Sprachsynthese (ElevenLabs) ist erschöpft. Das Sprecher-Skript liegt vor und kann nachvertont werden. |
+| Beschreibung | Hinweis: Fassung ohne Sprecher. Das Kontingent für die Sprachsynthese (ElevenLabs) ist erschöpft. Das Sprecher-Skript liegt vor und kann nachvertont werden. – Eine neue Studie der Universität Hamburg und des Max-Planck-Instituts für Meteorologie rechnet 72 Simulationen für 34 Länder durch: Wird die Atlantikströmung AMOC schwächer, wird der größte Teil Europas bis 2100 trotzdem nicht kälter als vor der Industrialisierung. Anders im Nordwesten: Irland könnte schon bei 35 Prozent Abschwächung kälter werden – wenn die Emissionen niedrig bleiben. |
+| Quellen | Universität Hamburg; Max-Planck-Institut für Meteorologie; Nature (Alastrué de Asenjo/Schaumann, 2026) |
