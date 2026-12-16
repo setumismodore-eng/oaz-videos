@@ -1,0 +1,13 @@
+# Oranienburg-Blindgänger – Metadaten
+
+| Feld | Wert |
+| --- | --- |
+| Titel | Bombe Nr. 240 – und rund 250 liegen noch im Boden. Warum Oranienburg nie fertig wird. |
+| Marke | OAZ |
+| Form | Erklärstück, 16:9, 1920 × 1080, 25 fps |
+| Dauer | 1:59 |
+| Datum | 16. Dezember 2026 |
+| Ton | ohne Sprecher, Musikbett; Sprechertext als eingebrannte Untertitel |
+| Hinweis | Hinweis: Fassung ohne Sprecher. Das Kontingent für die Sprachsynthese (ElevenLabs) ist erschöpft. Das Sprecher-Skript liegt vor und kann nachvertont werden. |
+| Beschreibung | Hinweis: Fassung ohne Sprecher. Das Kontingent für die Sprachsynthese (ElevenLabs) ist erschöpft. Das Sprecher-Skript liegt vor und kann nachvertont werden. — Am 15. Dezember 2026 hat der Kampfmittelbeseitigungsdienst in Oranienburg wieder eine Weltkriegsbombe entschärft: 250 Kilogramm, amerikanische Bauart, rund 6,50 Meter tief. Knapp 3.800 Menschen mussten ihre Wohnungen verlassen. Es war die vierte Entschärfung in diesem Jahr und nach Angaben der Stadt die 240. Bombe seit 1990. Oranienburg war im Zweiten Weltkrieg ein Rüstungszentrum; viele Bomben hatten chemische Langzeitzünder, die im Boden versagten. Von Oktober 1991 bis November 2024 wurden 233 Sprengbomben gefunden, mehr als die Hälfte mit gefährlichen Zündern. Fachleute vermuten noch 200 bis 270 Großbomben unter der Stadt. |
+| Quellen | Stadt Oranienburg; dpa; Staatskanzlei Brandenburg; Euronews; BTU-Gutachten 2008 (nach Tagesspiegel); Foto: IMAGO |
