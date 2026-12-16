@@ -1,0 +1,13 @@
+# Rundfunkverträge Sachsen-Anhalt – Metadaten
+
+| Feld | Wert |
+| --- | --- |
+| Titel | 161 Millionen Euro im Jahr, 18,36 Euro pro Wohnung. Was die Kündigung der Rundfunkverträge in Sachsen-Anhalt wirklich ändert – und wann. |
+| Marke | OAZ |
+| Form | Erklärstück, 16:9, 1920 × 1080, 25 fps |
+| Dauer | 2:14 |
+| Datum | 16. Dezember 2026 |
+| Ton | ohne Sprecher, Musikbett; Sprechertext als eingebrannte Untertitel |
+| Hinweis | Hinweis: Fassung ohne Sprecher. Das Kontingent für die Sprachsynthese (ElevenLabs) ist erschöpft. Das Sprecher-Skript liegt vor und kann nachvertont werden. |
+| Beschreibung | Hinweis: Fassung ohne Sprecher. Das Kontingent für die Sprachsynthese (ElevenLabs) ist erschöpft. Das Sprecher-Skript liegt vor und kann nachvertont werden. — Der Landtag in Magdeburg hat am 16. Dezember 2026 mit 43 zu 39 Stimmen beschlossen, dass Sachsen-Anhalt die sieben Rundfunkstaatsverträge kündigen soll; dafür stimmten AfD und BSW. Gekündigt ist damit noch nichts: Der Beschluss ist ein Auftrag an die Landesregierung, der Landtag stimmt noch einmal ab. Ziel ist der 31. Dezember 2029. 2025 gingen aus Sachsen-Anhalt 161,2 Millionen Euro Rundfunkbeitrag an den MDR, gut ein Viertel seiner Beitragserträge. Für die rund 1,1 Millionen angemeldeten Wohnungen gilt vorerst weiter 18,36 Euro im Monat. Ob der Beitrag nach einem Austritt entfällt, ist juristisch offen. |
+| Quellen | dpa; Landtag Sachsen-Anhalt; Verfassungsblog; MDR-Staatsvertrag; Medienstaatsvertrag; ARD ZDF Deutschlandradio Beitragsservice; Bundesverfassungsgericht; Fotos: IMAGO |
