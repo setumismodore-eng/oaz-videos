@@ -1,0 +1,16 @@
+# Steuernachteil fürs Selbstwohnen – Metadaten
+
+| Feld | Wert |
+| --- | --- |
+| Titel | 87.000 Euro Nachteil fürs Selbstwohnen. Warum Deutschland das Land der Mieter bleibt |
+| Kurztitel | 87.000 Euro Nachteil fürs Selbstwohnen |
+| Marke | OAZ |
+| Form | Erklärstück, 16:9, 1920 × 1080, 25 fps |
+| Dauer | 2:25 |
+| Datum | 18. Dezember 2026 |
+| Ton | ohne Sprecher, Musikbett; Sprechertext als eingebrannte Untertitel |
+| Hinweis | Hinweis: Fassung ohne Sprecher. Das Kontingent für die Sprachsynthese (ElevenLabs) ist erschöpft. Das Sprecher-Skript liegt vor und kann nachvertont werden. Express-Produktion ohne redaktionelle Freigabe. |
+| Teaser | Zwei gleiche Wohnungen, zwei Käufer: Wer vermietet, liegt nach 15 Jahren steuerlich vorn – in den Großstädten um bis zu 87.000 Euro. |
+| Beschreibung | Hinweis: Fassung ohne Sprecher. Das Kontingent für die Sprachsynthese (ElevenLabs) ist erschöpft. Das Sprecher-Skript liegt vor und kann nachvertont werden. — Wer eine Wohnung für 300.000 Euro kauft und vermietet, liegt nach einer Modellrechnung des arbeitgebernahen Instituts der deutschen Wirtschaft (IW) nach 15 Jahren um gut 34.000 Euro vor dem, der selbst einzieht – weil nur Vermieter Zinsen, Abschreibung und Instandhaltung absetzen können. In den sieben größten Städten sind es für eine durchschnittliche 100-Quadratmeter-Wohnung rund 87.000 Euro. Erst ab mehr als 70 Prozent Eigenkapital fährt der Selbstnutzer besser. In den Niederlanden ist es umgekehrt. Deutschland hat mit 47 Prozent die niedrigste Wohneigentumsquote der EU (Schnitt 68 Prozent). Das IW schlägt einen Freibetrag von 500.000 Euro bei der Grunderwerbsteuer für Selbstnutzer vor. |
+| Schlagwörter | Wohneigentum, Steuern, Grunderwerbsteuer, Vermieter, Eigentumsquote, Immobilien, IW Köln, Eurostat |
+| Quellen | Institut der deutschen Wirtschaft (IW-Trends 2/2026, Voigtländer/Wagner); Eurostat (EU-SILC, 2024); Grunderwerbsteuersätze der Länder, Stand Dezember 2026; Fotos: IMAGO |
