@@ -149,6 +149,7 @@ footer { margin-top:72px; border-top:1px solid var(--rule); padding-top:18px; di
 .wz { --wa:147,197,238; position:relative; display:grid; grid-template-columns:minmax(0,1.65fr) minmax(0,1fr); gap:44px; align-items:center; margin:36px 0 8px; padding:26px 40px 26px 26px;
   border-radius:22px; overflow:hidden; color:#F2F2F0; background:linear-gradient(160deg,#05070B 0%,#08101C 55%,#0C1A2D 100%); box-shadow:0 40px 80px -40px rgba(8,16,28,.7); transition:background .6s; }
 .wz.talk { --wa:215,191,149; background:linear-gradient(160deg,#08090B 0%,#121214 55%,#1E1B15 100%); }
+.wz.auto { --wa:239,58,70; background:linear-gradient(160deg,#080606 0%,#120A0B 55%,#1E0D0F 100%); }
 .wz::before { content:""; position:absolute; left:-10%; right:-10%; bottom:-55%; height:90%; background:radial-gradient(ellipse 50% 50% at 50% 50%,rgba(var(--wa),.16),rgba(var(--wa),.05) 45%,rgba(var(--wa),0) 75%); pointer-events:none; animation:wzatmen 7s ease-in-out infinite alternate; }
 .wz > * { position:relative; }
 .wz-bild { position:relative; aspect-ratio:16/9; border-radius:14px; overflow:hidden; background:#000; box-shadow:0 0 0 1px rgba(var(--wa),.14),0 30px 60px -30px rgba(0,0,0,.9); }
@@ -224,6 +225,7 @@ footer { margin-top:72px; border-top:1px solid var(--rule); padding-top:18px; di
       <div class="wz-werk" role="group" aria-label="Werkzeug wählen">
         <button type="button" data-w="live" aria-pressed="true">Take LIVE</button>
         <button type="button" data-w="talk" aria-pressed="false">TALK</button>
+        <button type="button" data-w="auto" aria-pressed="false">AUTO</button>
       </div>
       <div class="wz-teil" data-teil="live">
         <h2>Take <span>LIVE</span></h2>
@@ -240,6 +242,12 @@ footer { margin-top:72px; border-top:1px solid var(--rule); padding-top:18px; di
         <p>Aus einer langen Aufnahme – Podium, Interview, Pressekonferenz – entsteht das ganze Paket: Langfassung mit Kapiteln, Clipouts und Shorts, jeweils mit Untertiteln, Logo und Titeln im Design der Redaktion.</p>
         <p>TALK findet die stärksten Momente; vor dem Rendern wird die Auswahl geprüft.</p>
         <span class="wz-fuss">Gezeigt mit Beispielbildern.</span>
+      </div>
+      <div class="wz-teil" data-teil="auto" hidden>
+        <h2>AUTO</h2>
+        <p>Artikel to Video. AUTO liest mehrmals täglich die veröffentlichten Artikel von BLZ und OAZ, bewertet ihre Eignung als Video und produziert daraus Infografik-Videos: Skript, Stimme, Grafik und Thumbnails, jede Zahl mit Quelle im Bild.</p>
+        <p>Mit Express ohne Freigabe direkt auf diese Seite, sonst nach der Abnahme.</p>
+        <span class="wz-fuss">Gezeigt am Video „Rentenatlas 2026“.</span>
       </div>
     </div>
   </section>
@@ -464,7 +472,7 @@ if (h && /^[A-Za-z0-9._~-]+$/.test(h)) {
   if (v) { const m = monat(v.datum); offen.add(m); render(); const k = document.querySelector(`[data-id="${h}"]`); if (k) k.scrollIntoView({ block: "center" }); zeige(h, false); }
 }
 </script><script>
-/* Werkzeug-Beiträge: läuft stumm in Schleife (nicht bei „Bewegung reduzieren“ oder Datensparmodus), Klick spielt mit Ton; Umschalter Take LIVE / TALK */
+/* Werkzeug-Beiträge: läuft stumm in Schleife (nicht bei „Bewegung reduzieren“ oder Datensparmodus), Klick spielt mit Ton; Umschalter Take LIVE / TALK / AUTO */
 (() => {
   const wz = document.getElementById("wz"), v = document.getElementById("wz-video"), bild = document.getElementById("wz-bild"); if (!v) return;
   const ruhig = matchMedia("(prefers-reduced-motion: reduce)").matches || (navigator.connection && navigator.connection.saveData);
@@ -480,9 +488,9 @@ if (h && /^[A-Za-z0-9._~-]+$/.test(h)) {
   werk.forEach(b => b.addEventListener("click", () => {
     if (b.getAttribute("aria-pressed") === "true") return;
     druck(werk, b); const w = b.dataset.w;
-    wz.classList.toggle("talk", w === "talk");
+    wz.classList.toggle("talk", w === "talk"); wz.classList.toggle("auto", w === "auto");
     wz.querySelectorAll(".wz-teil").forEach(t => { const an = t.dataset.teil === w; t.hidden = !an; t.classList.remove("rein"); if (an) { void t.offsetWidth; t.classList.add("rein"); } });
-    laden(w === "talk" ? "talk" : (fass.find(x => x.getAttribute("aria-pressed") === "true") || fass[0]).dataset.f);
+    laden(w === "talk" ? "talk" : w === "auto" ? "auto" : (fass.find(x => x.getAttribute("aria-pressed") === "true") || fass[0]).dataset.f);
   }));
   if ("IntersectionObserver" in window) new IntersectionObserver(es => es.forEach(e => { if (bild.classList.contains("ton")) return; if (e.isIntersecting) { if (!ruhig) v.play().catch(() => {}); } else v.pause(); })).observe(v);
   else stumm();
