@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>NO/TL Pakete</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0D12;--tx:#F2F1EE;--mu:#8E929B;--mu2:#B5BAC4;--line:rgba(255,255,255,.1);--take:#9CC8F0;--talk:#D7BF95;--auto:#E5484D;--pad:56px}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--take);outline-offset:2px}
+
+/* Kopf */
+.kopf{position:fixed;top:0;left:0;right:0;z-index:20;height:72px;display:flex;align-items:center;gap:24px;padding:0 var(--pad);background:linear-gradient(180deg,rgba(11,13,18,.92),rgba(11,13,18,0));transition:background .3s}
+.kopf.fest{background:rgba(11,13,18,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.marke{font-weight:800;font-size:22px;letter-spacing:-.02em}
+.unter{font-size:13px;color:var(--mu)}
+.sp{flex:1}
+.pills{display:flex;gap:4px;flex-wrap:wrap}
+.pill{border:0;background:rgba(11,13,18,.7);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600;cursor:pointer;color:var(--mu2)}
+.pill[aria-pressed="true"]{background:var(--tx);color:var(--bg)}
+.pill[data-w="TAKE"]{color:var(--take)}.pill[data-w="TALK"]{color:var(--talk)}.pill[data-w="AUTO"]{color:var(--auto)}
+.pill[aria-pressed="true"][data-w]{background:var(--tx);color:var(--bg)}
+.trenn{width:1px;height:22px;background:var(--line)}
+.suche{display:flex;align-items:center;gap:8px;height:38px;padding:0 12px;border-radius:8px;background:rgba(255,255,255,.07);width:220px}
+.suche input{all:unset;flex:1;font-size:13px;color:var(--tx);min-width:0}
+.suche input::placeholder{color:var(--mu)}
+
+/* Aufmacher */
+.auf{position:relative;height:min(640px,78vh);min-height:480px;overflow:hidden}
+.auf-bild{position:absolute;top:0;right:0;width:54%;height:100%}
+.auf-bild img,.auf-bild video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 50%}
+.auf-bild.hoch img.bg{filter:blur(28px) brightness(.5);transform:scale(1.15)}
+.auf-bild.hoch .vg{position:absolute;top:8%;bottom:8%;left:50%;transform:translateX(-50%);aspect-ratio:9/16;height:84%;width:auto;border-radius:10px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.auf-bild.hoch .vg img,.auf-bild.hoch .vg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.auf::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--bg) 49%,rgba(11,13,18,.6) 60%,rgba(11,13,18,0) 76%)}
+.auf::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,var(--bg) 0%,rgba(11,13,18,0) 40%)}
+.auf-text{position:absolute;z-index:2;left:var(--pad);bottom:84px;width:min(640px,calc(100% - 2*var(--pad)));display:flex;flex-direction:column;gap:16px}
+.kz{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;font-weight:600}
+.neu{background:var(--tx);color:var(--bg);padding:4px 7px;border-radius:4px;font-size:10px;font-weight:800;letter-spacing:.12em}
+.punkt{color:#5D6472}
+h1{margin:0;font-size:clamp(32px,4vw,54px);line-height:1.04;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
+.auf-unter{margin:-6px 0 0;font-size:20px;line-height:1.3;font-weight:600;color:#DADDE2;max-width:600px}
+.auf-teaser{margin:0;font-size:16px;line-height:1.5;color:#C9CDD4;max-width:560px}
+.meta{font-size:13px;color:var(--mu2)}
+.knoepfe{display:flex;gap:12px;flex-wrap:wrap;margin-top:4px}
+.k1,.k2{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 22px;border-radius:6px;border:0;cursor:pointer;font-weight:700;font-size:14px}
+.k1{background:var(--tx);color:var(--bg)}
+.k2{background:rgba(255,255,255,.14);color:var(--tx);font-weight:600}
+.k2:hover{background:rgba(255,255,255,.22)}
+.k1:hover{background:#fff}
+.k2:disabled{opacity:.7;cursor:default}
+
+/* Zeitleiste */
+main{padding:28px 0 0}
+.kopfzeile{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding:0 var(--pad) 28px}
+.kopfzeile h2{margin:0;font-size:22px;font-weight:700}
+.kopfzeile span{font-size:13px;color:var(--mu)}
+.tag{display:flex;padding-left:var(--pad)}
+.schiene{flex:0 0 170px;position:relative;padding-bottom:44px}
+.schiene::before{content:"";position:absolute;left:5px;top:14px;bottom:0;width:1px;background:var(--line)}
+.tag:last-of-type .schiene::before{bottom:44px}
+.dot{position:absolute;left:0;top:8px;width:11px;height:11px;border-radius:50%;background:#5D6472;box-shadow:0 0 0 4px var(--bg)}
+.tag.frisch .dot{background:var(--take)}
+.datum{padding-left:26px;display:flex;flex-direction:column;gap:4px}
+.dnum{font-size:44px;font-weight:300;line-height:.9;letter-spacing:-.03em}
+.dmon{font-size:14px;font-weight:600}
+.dwt{font-size:12px;color:var(--mu)}
+.rel{margin-top:6px;align-self:flex-start;font-size:11px;font-weight:700;color:var(--bg);background:var(--take);padding:3px 8px;border-radius:999px}
+.reihe-w{flex:1;min-width:0;padding-bottom:44px;position:relative}
+.reihe{display:flex;gap:14px;overflow-x:auto;padding-right:var(--pad);scroll-snap-type:x proximity;scrollbar-width:none}
+.reihe::-webkit-scrollbar{display:none}
+.karte{flex:0 0 auto;display:flex;flex-direction:column;gap:8px;scroll-snap-align:start;cursor:pointer;border:0;background:none;padding:0;text-align:left}
+.karte.quer{width:391px}.karte.hoch{width:124px}
+.bild{position:relative;height:220px;border-radius:8px;overflow:hidden;background:#161A22;transition:transform .25s ease,box-shadow .25s ease}
+.bild img,.bild video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.karte:hover .bild,.karte:focus-visible .bild{transform:translateY(-3px);box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.chip{position:absolute;left:8px;top:8px;background:rgba(11,13,18,.82);font-size:11px;font-weight:600;padding:4px 7px;border-radius:4px}
+.bild .neu{position:absolute;right:8px;top:8px;font-size:9px;padding:4px 6px;border-radius:3px}
+.wz{display:flex;align-items:center;gap:6px;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.wz i{width:6px;height:6px;border-radius:50%;background:currentColor}
+.wz.TAKE{color:var(--take)}.wz.TALK{color:var(--talk)}.wz.AUTO{color:var(--auto)}
+.ti{font-size:14px;font-weight:600;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.karte.hoch .ti{-webkit-line-clamp:4}
+.mt{font-size:12px;color:var(--mu)}
+.pfeil{position:absolute;top:96px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(11,13,18,.85);display:grid;place-items:center;cursor:pointer;opacity:0;transition:opacity .2s;z-index:3}
+.reihe-w:hover .pfeil{opacity:1}
+.pfeil.re{right:16px}.pfeil.li{left:-20px}
+.mehr{padding:8px var(--pad) 0 calc(var(--pad) + 196px)}
+.mehr button{height:44px;padding:0 20px;border-radius:6px;border:1px solid rgba(255,255,255,.16);background:none;font-size:13px;font-weight:600;cursor:pointer}
+.mehr button:hover{background:rgba(255,255,255,.06)}
+.leer{padding:40px var(--pad);color:var(--mu)}
+footer{margin-top:64px;padding:28px var(--pad);border-top:1px solid var(--line);display:flex;gap:24px;flex-wrap:wrap;font-size:12px;color:var(--mu)}
+footer b{color:var(--tx);font-weight:800}
+
+/* Spieler */
+dialog{border:0;padding:0;background:#15171C;color:var(--tx);border-radius:14px;width:min(1100px,94vw);max-height:92vh;overflow:auto;box-shadow:0 40px 120px rgba(0,0,0,.7)}
+dialog::backdrop{background:rgba(5,5,7,.82);backdrop-filter:blur(6px)}
+.sp-in{display:flex;gap:28px;padding:28px;flex-wrap:wrap}
+.sp-vid{flex:1 1 520px;min-width:0;display:flex;justify-content:center;background:#000;border-radius:10px;overflow:hidden}
+.sp-vid video{display:block;max-width:100%;max-height:78vh}
+.sp-info{flex:1 1 300px;display:flex;flex-direction:column;gap:12px}
+.sp-info h3{margin:0;font-size:22px;line-height:1.2}
+.sp-info p{margin:0;font-size:14px;line-height:1.55;color:#C9CDD4}
+.sp-q{font-size:12px;color:var(--mu);line-height:1.5}
+.zu{position:sticky;top:12px;float:right;margin:12px 12px 0 0;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.55);display:grid;place-items:center;cursor:pointer;z-index:2}
+
+@media (max-width:900px){
+  :root{--pad:18px}
+  .kopf{position:relative;height:auto;flex-wrap:wrap;padding-top:12px;padding-bottom:12px;gap:10px;background:var(--bg)}
+  .kopf .sp{display:none}.trenn{display:none}
+  .suche{width:100%;order:9}
+  .auf{height:auto;min-height:0;display:flex;flex-direction:column}
+  .auf-bild{position:relative;width:100%;height:56vw;min-height:220px}
+  .auf::before{background:linear-gradient(0deg,var(--bg) 30%,rgba(11,13,18,0) 60%)}
+  .auf-text{position:relative;left:auto;bottom:auto;width:auto;padding:16px var(--pad) 24px}
+  .auf::before,.auf::after{display:none}
+  .punkt{display:none}
+  .auf-bild img,.auf-bild video{object-position:50% 50%}
+  .tag{flex-direction:column;padding-left:var(--pad)}
+  .schiene{flex:none;padding-bottom:12px}
+  .schiene::before{display:none}
+  .datum{flex-direction:row;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .dnum{font-size:30px}
+  .karte.quer{width:280px}.karte.hoch{width:90px}
+  .bild{height:158px}
+  .mehr{padding-left:var(--pad)}
+  .pfeil{display:none}
+}
+@media (prefers-reduced-motion:reduce){.bild,.kopf{transition:none}}
+</style>
+</head>
+<body>
+<header class="kopf" id="kopf">
+  <a class="marke" href="../">NO/TL</a>
+  <span class="unter">Pakete</span>
+  <span class="sp"></span>
+  <div class="pills" role="group" aria-label="Nach Werkzeug filtern" id="fw">
+    <button class="pill" type="button" data-w="" aria-pressed="true">Alles</button>
+    <button class="pill" type="button" data-w="TAKE" aria-pressed="false">TAKE</button>
+    <button class="pill" type="button" data-w="TALK" aria-pressed="false">TALK</button>
+    <button class="pill" type="button" data-w="AUTO" aria-pressed="false">AUTO</button>
+  </div>
+  <span class="trenn"></span>
+  <div class="pills" role="group" aria-label="Nach Marke filtern" id="fm">
+    <button class="pill" type="button" data-m="blz" aria-pressed="false">BLZ</button>
+    <button class="pill" type="button" data-m="oaz" aria-pressed="false">OAZ</button>
+  </div>
+  <label class="suche"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8E929B" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Thema, Person, Ort …" aria-label="Suchen"></label>
+</header>
+
+<section class="auf" id="auf" aria-label="Neuestes Paket"></section>
+
+<main>
+  <div class="kopfzeile"><h2>Neueste zuerst</h2><span id="seit"></span></div>
+  <div id="liste"></div>
+  <div class="mehr" id="mehr" hidden><button type="button" id="mehr-k"></button></div>
+</main>
+
+<footer><b>NO/TL</b><span>Pakete der Berliner Zeitung und der Ostdeutschen Allgemeinen · nur intern</span><span class="sp"></span><span id="stand"></span></footer>
+
+<dialog id="spieler" aria-label="Video">
+  <button class="zu" type="button" aria-label="Schließen" id="zu"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+  <div class="sp-in" id="sp-in"></div>
+</dialog>
+
+<script>
+/* Daten: die Liste VIDEOS der Übersichtsseite (../index.html) – so bleibt diese Seite ohne eigenen Build aktuell. */
+const R = "../";
+const MON = ["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
+const WT = ["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
+const KURZ = { oaz: "OAZ", blz: "BLZ" };
+/* Welches Werkzeug ein Video gemacht hat. Ein Feld „werkzeug“ in den Daten geht vor. */
+const WERKZEUG = { Infografik: "AUTO", "Erklärstück": "AUTO", Analyse: "AUTO", Nachricht: "AUTO", Kommentar: "TAKE", Bericht: "TAKE", Reel: "TAKE", Clipout: "TALK", Short: "TALK", Langfassung: "TALK" };
+const TAGE_EINZELN = 21;
+const REDUZ = matchMedia("(prefers-reduced-motion: reduce)").matches || (navigator.connection && navigator.connection.saveData);
+const PLAY = '<svg width="12" height="14" viewBox="0 0 14 16" aria-hidden="true"><path d="M0 0l14 8-14 8z" fill="currentColor"/></svg>';
+const DL = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>';
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const tagVon = d => { const [t, m, j] = d.split(".").map(Number); return new Date(j, m - 1, t); };
+const schluessel = d => d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
+const heute = (() => { const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); })();
+const tageHer = d => Math.round((heute - d) / 864e5);
+const relativ = d => { const t = tageHer(d); return t === 0 ? "Heute" : t === 1 ? "Gestern" : ""; };
+const langDatum = d => `${d.getDate()}. ${MON[d.getMonth()]} ${d.getFullYear()}`;
+const werkzeug = v => v.werkzeug || WERKZEUG[v.form] || "AUTO";
+const hoch = v => (v.format || "").startsWith("9");
+
+let V = [], fw = "", fm = "", q = "", zeigeAlt = false, neuSeit = null;
+
+/* „Neu seit dem letzten Besuch“: pro Browser gemerkt; beim ersten Besuch gelten die letzten drei Tage als neu. */
+function merkeBesuch(neueste) {
+  let alt = null;
+  try { alt = localStorage.getItem("notl-pakete-besuch"); localStorage.setItem("notl-pakete-besuch", String(schluessel(heute))); } catch (e) {}
+  if (alt) return Number(alt);
+  const d = new Date(neueste); d.setDate(d.getDate() - 3); return schluessel(d);
+}
+const istNeu = v => schluessel(v._d) > neuSeit;
+
+async function lade() {
+  const t = await (await fetch(R + "index.html", { cache: "no-cache" })).text();
+  const m = t.match(/const VIDEOS = (\[[\s\S]*?\]);\n/);
+  if (!m) throw new Error("keine Daten");
+  V = JSON.parse(m[1]).map(v => ({ ...v, _d: tagVon(v.datum), _w: werkzeug(v) }));
+  V.sort((a, b) => b._d - a._d || (b.zeit || "").localeCompare(a.zeit || ""));
+  neuSeit = merkeBesuch(V[0]._d);
+  const st = t.match(/Stand:\s*([^<]+)</); document.getElementById("stand").textContent = st ? "Stand: " + st[1].trim() : "";
+}
+
+function gefiltert() {
+  const s = q.trim().toLowerCase();
+  return V.filter(v => (!fw || v._w === fw) && (!fm || v.marke === fm) &&
+    (!s || [v.titel, v.teaser, v.form, v.autor, v.quellen].join(" ").toLowerCase().includes(s)));
+}
+
+function aufmacher() {
+  const v = V[0], el = document.getElementById("auf");
+  const vid = REDUZ ? "" : `<video muted loop playsinline autoplay preload="metadata" poster="${esc(R + v.thumb)}" src="${esc(R + v.video)}"></video>`;
+  const bild = hoch(v)
+    ? `<div class="auf-bild hoch"><img class="bg" src="${esc(R + v.thumb)}" alt=""><div class="vg"><img src="${esc(R + v.thumb)}" alt="">${vid}</div></div>`
+    : `<div class="auf-bild"><img src="${esc(R + v.thumb)}" alt="">${vid}</div>`;
+  const rel = relativ(v._d);
+  const i = v.titel.indexOf(". "), kopfz = i > 10 && i < v.titel.length - 3 ? [v.titel.slice(0, i + 1), v.titel.slice(i + 2)] : [v.titel, ""];
+  el.innerHTML = `${bild}<div class="auf-text">
+    <div class="kz">${istNeu(v) ? '<span class="neu">NEU</span>' : ""}<span>${esc(rel ? rel + ", " + langDatum(v._d) : WT[v._d.getDay()] + ", " + langDatum(v._d))}${v.zeit ? ", " + esc(v.zeit) + " Uhr" : ""}</span><span class="punkt">·</span><span class="wz ${v._w}" style="font-size:12px"><i></i>${v._w} · ${esc(v.form)}</span></div>
+    <h1>${esc(kopfz[0])}</h1>${kopfz[1] ? `<p class="auf-unter">${esc(kopfz[1])}</p>` : ""}
+    ${v.teaser ? `<p class="auf-teaser">${esc(v.teaser)}</p>` : ""}
+    <div class="meta">${esc(KURZ[v.marke] || "")} · ${hoch(v) ? "9:16" : "16:9"} · ${esc(v.dauer)}</div>
+    <div class="knoepfe"><button class="k1" type="button" data-spiel="${esc(v.id)}">${PLAY}Abspielen</button>${v.paket ? `<button class="k2" type="button" data-paket="${esc(v.id)}">${DL}Paket laden · ${esc(v.paket.mb)} MB</button>` : ""}</div>
+  </div>`;
+}
+
+function karte(v, chip) {
+  return `<button class="karte ${hoch(v) ? "hoch" : "quer"}" type="button" data-spiel="${esc(v.id)}" aria-label="${esc(v.titel)} abspielen">
+    <div class="bild"><img loading="lazy" src="${esc(R + v.thumb)}" alt="">${chip ? `<span class="chip">${esc(chip)}</span>` : ""}${istNeu(v) ? '<span class="neu">NEU</span>' : ""}</div>
+    <span class="wz ${v._w}"><i></i>${v._w} · ${esc(v.form)}</span>
+    <span class="ti">${esc(v.titel)}</span>
+    <span class="mt">${esc(KURZ[v.marke] || "")} · ${esc(v.dauer)}</span>
+  </button>`;
+}
+
+function block(kopf, items, chipVon, frisch) {
+  return `<section class="tag${frisch ? " frisch" : ""}"><div class="schiene"><span class="dot"></span><div class="datum">${kopf}</div></div>
+    <div class="reihe-w"><button class="pfeil li" type="button" aria-label="Zurück blättern" data-blatt="-1"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F2F1EE" stroke-width="2" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><div class="reihe">${items.map(v => karte(v, chipVon(v))).join("")}</div><button class="pfeil re" type="button" aria-label="Weiter blättern" data-blatt="1"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F2F1EE" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div></section>`;
+}
+
+function liste() {
+  const L = gefiltert(), el = document.getElementById("liste");
+  const n = V.filter(istNeu).length;
+  document.getElementById("seit").textContent = n ? `${n} ${n === 1 ? "Paket" : "Pakete"} seit dem letzten Besuch` : "Seit dem letzten Besuch nichts Neues";
+  if (!L.length) { el.innerHTML = '<p class="leer">Nichts gefunden.</p>'; document.getElementById("mehr").hidden = true; return; }
+  const grenze = new Date(V[0]._d); grenze.setDate(grenze.getDate() - TAGE_EINZELN);
+  const tage = new Map(), monate = new Map();
+  for (const v of L) {
+    if (v._d > grenze) { const k = schluessel(v._d); if (!tage.has(k)) tage.set(k, []); tage.get(k).push(v); }
+    else { const k = v._d.getFullYear() * 100 + v._d.getMonth(); if (!monate.has(k)) monate.set(k, []); monate.get(k).push(v); }
+  }
+  let h = "";
+  for (const items of tage.values()) {
+    const d = items[0]._d, rel = relativ(d);
+    h += block(`<span class="dnum">${d.getDate()}</span><span class="dmon">${MON[d.getMonth()]}</span><span class="dwt">${WT[d.getDay()]}</span>${rel ? `<span class="rel">${rel}</span>` : ""}`,
+      items, v => v.zeit ? v.zeit + " Uhr" : v.dauer, items.some(istNeu));
+  }
+  const mk = [...monate.keys()];
+  if (zeigeAlt) for (const k of mk) {
+    const items = monate.get(k), d = items[0]._d;
+    h += block(`<span class="dnum" style="font-size:30px">${MON[d.getMonth()]}</span><span class="dwt">${d.getFullYear()} · ${items.length} ${items.length === 1 ? "Paket" : "Pakete"}</span>`,
+      items, v => `${v._d.getDate()}. ${MON[v._d.getMonth()]}`, false);
+  }
+  el.innerHTML = h;
+  const m = document.getElementById("mehr");
+  m.hidden = !mk.length || zeigeAlt;
+  if (mk.length) document.getElementById("mehr-k").textContent = "Ältere laden – " + mk.map(k => MON[k % 100]).join(", ");
+}
+
+/* Vorschau beim Darüberfahren (nicht bei „Bewegung reduzieren“ oder Datensparmodus) */
+if (!REDUZ) {
+  document.addEventListener("pointerover", e => {
+    const k = e.target.closest(".karte"); if (!k || k.querySelector("video")) return;
+    const v = V.find(x => x.id === k.dataset.spiel); if (!v) return;
+    const t = setTimeout(() => { const el = document.createElement("video"); el.muted = true; el.loop = true; el.playsInline = true; el.src = R + v.video; k.querySelector(".bild").appendChild(el); el.play().catch(() => {}); }, 450);
+    k.addEventListener("pointerleave", () => { clearTimeout(t); const el = k.querySelector("video"); if (el) { el.pause(); el.remove(); } }, { once: true });
+  });
+}
+
+/* Spieler */
+const dlg = document.getElementById("spieler");
+function spiele(id) {
+  const v = V.find(x => x.id === id); if (!v) return;
+  document.getElementById("sp-in").innerHTML = `<div class="sp-vid"><video controls autoplay playsinline poster="${esc(R + v.thumb)}" src="${esc(R + v.video)}"></video></div>
+    <div class="sp-info"><span class="wz ${v._w}"><i></i>${v._w} · ${esc(v.form)}</span><h3>${esc(v.titel)}</h3>
+    <span class="meta">${esc(KURZ[v.marke] || "")} · ${hoch(v) ? "9:16" : "16:9"} · ${esc(v.dauer)} · ${esc(langDatum(v._d))}${v.zeit ? ", " + esc(v.zeit) + " Uhr" : ""}</span>
+    ${v.teaser ? `<p>${esc(v.teaser)}</p>` : ""}${v.quellen ? `<span class="sp-q">Quellen: ${esc(v.quellen)}</span>` : ""}
+    <div class="knoepfe">${v.paket ? `<button class="k1" type="button" data-paket="${esc(v.id)}">${DL}Paket laden · ${esc(v.paket.mb)} MB</button>` : ""}<a class="k2" href="${esc(R + "#" + v.id)}">Auf der Videoseite</a></div></div>`;
+  dlg.showModal();
+}
+dlg.addEventListener("close", () => { const el = dlg.querySelector("video"); if (el) el.pause(); document.getElementById("sp-in").innerHTML = ""; });
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+document.getElementById("zu").addEventListener("click", () => dlg.close());
+
+/* Paket: Dateien im Browser zu einer ZIP packen (wie auf der Videoseite) */
+let zl = null;
+function ladeZip() { if (zl) return zl; zl = new Promise((ok, f) => { const s = document.createElement("script"); s.src = "https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"; s.onload = () => ok(window.JSZip); s.onerror = () => { zl = null; f(); }; document.head.appendChild(s); }); return zl; }
+async function paket(b, v) {
+  const l = b.innerHTML; b.disabled = true;
+  try { b.textContent = "Wird gepackt …"; const Z = await ladeZip(), z = new Z();
+    for (const f of v.paket.dateien) { const r = await fetch(R + f.src); if (!r.ok) throw 0; z.file(f.name, await r.blob(), { compression: /\.(mp4|png|jpg)$/.test(f.name) ? "STORE" : "DEFLATE" }); }
+    const bl = await z.generateAsync({ type: "blob" }), a = document.createElement("a"); a.href = URL.createObjectURL(bl); a.download = v.paket.name; document.body.appendChild(a); a.click(); a.remove();
+    b.textContent = "Heruntergeladen";
+  } catch (e) { b.textContent = "Fehler – noch einmal versuchen"; }
+  setTimeout(() => { b.innerHTML = l; b.disabled = false; }, 4000);
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-paket],[data-spiel],[data-w],[data-m],[data-blatt],#mehr-k"); if (!t) return;
+  if (t.dataset.paket) { const v = V.find(x => x.id === t.dataset.paket); if (v && v.paket) paket(t, v); return; }
+  if (t.dataset.spiel) { spiele(t.dataset.spiel); return; }
+  if (t.dataset.blatt) { const r = t.parentElement.querySelector(".reihe"); r.scrollBy({ left: Number(t.dataset.blatt) * r.clientWidth * 0.8, behavior: REDUZ ? "auto" : "smooth" }); return; }
+  if (t.id === "mehr-k") { zeigeAlt = true; liste(); return; }
+  if ("w" in t.dataset) { fw = t.dataset.w; document.querySelectorAll("#fw .pill").forEach(o => o.setAttribute("aria-pressed", String(o === t))); liste(); return; }
+  if ("m" in t.dataset) { fm = fm === t.dataset.m ? "" : t.dataset.m; document.querySelectorAll("#fm .pill").forEach(o => o.setAttribute("aria-pressed", String(o.dataset.m === fm))); liste(); }
+});
+document.getElementById("q").addEventListener("input", e => { q = e.target.value; if (q) zeigeAlt = true; liste(); });
+addEventListener("scroll", () => document.getElementById("kopf").classList.toggle("fest", scrollY > 40), { passive: true });
+
+lade().then(() => { aufmacher(); liste(); }).catch(() => {
+  document.getElementById("liste").innerHTML = '<p class="leer">Die Videoliste konnte nicht geladen werden. <a href="../" style="text-decoration:underline">Zur Videoseite</a></p>';
+});
+</script>
+</body>
+</html>
