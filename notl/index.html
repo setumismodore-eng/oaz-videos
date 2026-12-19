@@ -93,7 +93,7 @@ header nav a{padding:12px 0;color:var(--mute)}
 .in.seen{opacity:1;transform:none}
 .in:nth-child(2){transition-delay:.08s}.in:nth-child(3){transition-delay:.16s}.in:nth-child(4){transition-delay:.24s}
 @media (prefers-reduced-motion:reduce){.in{opacity:1;transform:none}.player{clip-path:none;transform:none}.player video{transform:none}}
-@media (max-width:720px){.row{gap:32px}.mod{padding:12vh 0}}
+@media (max-width:720px){.mod{padding:12vh 0}.row,.row.rev{flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:28px;margin-top:28px}.vid{order:-1;flex:none;width:100%}.txt{flex:none}}
 </style>
 
 <section id="take" class="mod" style="--c:var(--take)">
