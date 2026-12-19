@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NO/TL</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#08090B;--bg2:#0D0F12;--line:#1E2126;--ink:#F2F1EE;--soft:#C9CACD;--mute:#A3A6AC;--take:#9CC9E6;--talk:#D7BF95;--auto:#EE7A6F}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+a{color:inherit;text-decoration:none}
+h1,h2{text-wrap:balance;margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;letter-spacing:.06em}
+:focus-visible{outline:2px solid var(--take);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media (max-width:600px){.wrap{padding:0 18px}}
+</style>
+</head>
+<body>
+
+<style>
+header{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;padding-top:28px;padding-bottom:28px}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.02em}
+nav{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:13px}
+nav a{padding:10px 0}
+</style>
+<header class="wrap">
+<a class="logo" href="#top">NO/TL</a>
+<nav class="mono"><a href="#take" style="color:var(--take)">TAKE</a><a href="#talk" style="color:var(--talk)">TALK</a><a href="#auto" style="color:var(--auto)">AUTO</a><a href="#arbeitsweise" style="color:var(--mute)">TECHNIK</a></nav>
+</header>
+
+<style>
+.hero{padding-top:64px;padding-bottom:48px}
+.kicker{font-size:13px;color:var(--mute);margin-bottom:24px}
+.hero h1{font-size:clamp(40px,6.4vw,88px);line-height:1.02;font-weight:800;letter-spacing:-.035em;max-width:1060px}
+.lead{margin:32px 0 0;font-size:clamp(18px,1.8vw,21px);color:var(--soft);max-width:720px}
+.player{position:relative;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line),0 40px 120px rgba(156,201,230,.08)}
+.player video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+.play{position:absolute;right:24px;bottom:24px;width:72px;height:72px;border-radius:50%;border:1.5px solid rgba(242,241,238,.9);background:rgba(8,9,11,.4);color:var(--ink);display:grid;place-items:center;cursor:pointer;animation:atmen 2.4s ease-in-out infinite alternate;backdrop-filter:blur(6px)}
+.play.sm{width:56px;height:56px;right:20px;bottom:20px;animation:none}
+.player.on .play{display:none}
+@keyframes atmen{from{opacity:.6}to{opacity:1}}
+.cap{margin-top:12px;font-size:14px;color:var(--mute)}
+</style>
+<section id="top" class="wrap hero">
+<div class="kicker mono">VIDEOPRODUKTION FÜR BLZ UND OAZ</div>
+<h1>NO/TL</h1>
+<p class="lead">NO/TL erstellt aus Handyclips, Gesprächsaufnahmen und Artikeln fertige Videos. Schnitt, Titel, Untertitel und Gestaltung im Design der jeweiligen Marke laufen automatisch. Das System besteht aus drei Werkzeugen: TAKE, TALK und AUTO.</p>
+</section>
+<style>
+.mod{border-top:1px solid var(--line)}
+.mod .wrap{padding-top:104px;padding-bottom:104px}
+.name{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap}
+.name b{font-size:clamp(80px,13vw,176px);font-weight:900;letter-spacing:-.05em;line-height:.85}
+.name i{font-style:normal;font-size:16px}
+.row{margin-top:56px;display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.row.rev{flex-wrap:wrap-reverse}
+.txt{flex:1 1 380px}
+.vid{flex:999 1 540px;margin:0}
+.txt h2{font-size:clamp(26px,3vw,38px);line-height:1.15;font-weight:700;letter-spacing:-.02em}
+.txt p{margin:22px 0 0;font-size:18px;line-height:1.6;color:var(--soft)}
+.txt p+p{margin-top:16px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.pills span{border:1px solid #2A2D33;color:var(--soft);border-radius:999px;padding:8px 16px;font-size:14px}
+</style>
+<section id="take" class="mod">
+<div class="wrap">
+<div class="name"><b style="color:var(--take)">TAKE</b><i class="mono" style="color:#6F8FA6">/01 · AUS HANDYCLIPS</i></div>
+<div class="row">
+<div class="txt">
+<h2>Videos aus Handyaufnahmen</h2>
+<p>Reporter laden Clips vom Handy hoch und schreiben eine kurze Notiz zur Lage. TAKE liest Ort und Uhrzeit aus den Clips, ergänzt Zahlen mit Quelle und erstellt das Video mit Standortkarte, Zahlenband und Untertiteln, wahlweise mit KI-Stimme.</p>
+<p>Mit derselben Bedienung entstehen Kommentare und längere Reports mit Aufsager, O-Tönen und Infografiken.</p>
+<div class="pills"><span style="border-color:#2A3A46;color:var(--take)">Take LIVE</span><span>Mobile Report</span><span>Kommentar</span></div>
+</div>
+<figure class="vid">
+<div class="player" style="box-shadow:0 0 0 1px #24303A,0 30px 80px rgba(156,201,230,.10)"><video src="../videos/notl/take-live-handy.mp4" poster="img/take_handy.jpg" preload="none" playsinline controls></video><button class="play sm" aria-label="Video Take LIVE vom Handy abspielen"><svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20"><path d="M2 1.5v17L16.5 10z" fill="currentColor"/></svg></button></div>
+<figcaption class="cap">Take LIVE vom Handy · 0:38</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<style>
+.einsatz{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.einsatz .wrap{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;gap:10px 32px;align-items:baseline}
+</style>
+<section class="einsatz">
+<div class="wrap">
+<span class="mono" style="font-size:12px;color:var(--mute)">EINSATZ · 31. OKTOBER 2026</span>
+<span style="color:var(--soft)">Gen-Z-Demos in Berlin: 6 Take-LIVE-Videos zwischen 14 und 20 Uhr, je 15 bis 30 Minuten vom Anlegen bis zur Fertigstellung.</span>
+</div>
+</section>
+
+<section id="talk" class="mod" style="border-top:0">
+<div class="wrap">
+<div class="name"><b style="color:var(--talk)">TALK</b><i class="mono" style="color:#9C8C6E">/02 · AUS LANGEN AUFNAHMEN</i></div>
+<div class="row rev">
+<figure class="vid">
+<div class="player" style="box-shadow:0 0 0 1px #2E2A22,0 30px 80px rgba(215,191,149,.10)"><video src="../videos/notl/talk.mp4" poster="img/talk_poster.jpg" preload="none" playsinline controls></video><button class="play sm" aria-label="Video TALK abspielen"><svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20"><path d="M2 1.5v17L16.5 10z" fill="currentColor"/></svg></button></div>
+<figcaption class="cap">TALK · 0:39 · gezeigt an einem Demo-Szenario</figcaption>
+</figure>
+<div class="txt">
+<h2>Clips aus langen Aufnahmen</h2>
+<p>Für Podcasts, Interviews und Podiumsgespräche. TALK erstellt eine Abschrift, erkennt die Sprecher und wählt geeignete Ausschnitte aus. Daraus entstehen Clipouts (16:9) und Shorts (9:16) mit Titel, Thumbnail, Namensbalken und Untertiteln.</p>
+<p>Die Redaktion prüft die Auswahl, danach wird gerendert.</p>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.steps{margin:28px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--soft)}
+.steps li{border:1px solid #3A2624;border-radius:6px;padding:7px 10px}
+</style>
+<section id="auto" class="mod">
+<div class="wrap">
+<div class="name"><b style="color:var(--auto)">AUTO</b><i class="mono" style="color:#A2655F">/03 · AUS ARTIKELN</i></div>
+<div class="row">
+<div class="txt">
+<h2>Videos aus Artikeln</h2>
+<p>AUTO prüft regelmäßig die veröffentlichten Artikel von BLZ und OAZ und schlägt geeignete Themen vor. Für ein Thema schreibt es das Skript, prüft die Fakten, erstellt Infografiken und Sprachaufnahme und rendert das Video. Drehmaterial ist nicht nötig.</p>
+<p>Der Ablauf kann auch ohne manuelle Freigabe laufen.</p>
+<ol class="steps mono"><li>ARTIKEL</li><li>VORSCHLAG</li><li>SKRIPT</li><li>FAKTENCHECK</li><li>INFOGRAFIK</li><li>STIMME</li><li style="color:var(--auto)">VIDEO</li></ol>
+</div>
+<figure class="vid">
+<div class="player" style="box-shadow:0 0 0 1px #33201E,0 30px 80px rgba(238,122,111,.08)"><video src="../videos/notl/auto.mp4" poster="img/auto2_poster.jpg" preload="none" playsinline controls></video><button class="play sm" aria-label="Video AUTO abspielen"><svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20"><path d="M2 1.5v17L16.5 10z" fill="currentColor"/></svg></button></div>
+<figcaption class="cap">AUTO · 1:08</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+#arbeitsweise{background:var(--bg2);border-top:1px solid var(--line)}
+#arbeitsweise .wrap{padding-top:104px;padding-bottom:104px}
+#arbeitsweise h2{margin-top:18px;font-size:clamp(32px,4vw,52px);line-height:1.08;font-weight:800;letter-spacing:-.03em;max-width:860px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;margin-top:56px;background:var(--line);border-radius:12px;overflow:hidden}
+.facts div{background:var(--bg);padding:32px 28px}
+.facts b{font-size:18px;font-weight:600}
+.facts p{margin:12px 0 0;font-size:15px;line-height:1.6;color:var(--mute)}
+</style>
+<section id="arbeitsweise">
+<div class="wrap">
+<div class="mono" style="font-size:13px;color:var(--mute)">TECHNIK UND KOSTEN</div>
+<h2>Verarbeitung</h2>
+<div class="facts">
+<div><b>Lokale Verarbeitung</b><p>In TAKE und TALK laufen Abschrift, Gesichtserkennung, Schnitt und Rendering auf hauseigenen Rechnern. Das Videomaterial bleibt im Haus.</p></div>
+<div><b>Daten an die KI</b><p>Die KI erhält die Abschrift und einzelne Standbilder, nicht das Video.</p></div>
+<div><b>Rendern auf Anforderung</b><p>Gerendert wird nach der Abnahme oder auf Knopfdruck, nicht nach jeder Änderung.</p></div>
+<div><b>Kosten und Dauer</b><p>Die Bildsichtung eines Mobile Reports kostet rund zwei Cent. Ein Take-LIVE-Video von 20 Sekunden rendert in rund 45 Sekunden.</p></div>
+</div>
+</div>
+</section>
+
+<footer class="wrap" style="padding-top:56px;padding-bottom:64px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:baseline;justify-content:space-between">
+<span class="logo">NO/TL</span>
+<span class="mono" style="font-size:13px;color:var(--mute)">TAKE · TALK · AUTO · BLZ · OAZ</span>
+</footer>
+
+
+
+<script>
+{
+const vids = [...document.querySelectorAll('.player')];
+for (const p of vids) {
+  const v = p.querySelector('video'), b = p.querySelector('.play');
+  v.controls = false;
+  b.addEventListener('click', () => {
+    for (const o of vids) { const ov = o.querySelector('video'); if (ov !== v && !ov.paused) ov.pause(); }
+    p.classList.add('on'); v.controls = true;
+    v.play().catch(() => {});
+  });
+  v.addEventListener('play', () => { p.classList.add('on'); v.controls = true; });
+}
+}
+</script>
+</body>
+</html>
