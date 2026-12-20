@@ -85,6 +85,13 @@ h1{margin:0;font-size:clamp(32px,4vw,54px);line-height:1.04;font-weight:800;lett
 .kachel.h:not(.gross) .k-ti{font-size:11px;-webkit-line-clamp:3}
 .kachel.h:not(.gross) .wz{display:none}
 .k-mt{font-size:11px;color:var(--mu2)}
+.k-ohne{position:absolute;left:0;right:0;top:0;z-index:1;padding:7px 10px;background:#EA333C;color:#fff;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.2}
+.k-ohne span{display:block;font-size:11px;font-weight:500;letter-spacing:0;text-transform:none;opacity:.92}
+.kachel.h:not(.gross) .k-ohne span{display:none}
+.kachel.os .k-dat,.kachel.os .neu{top:auto;bottom:6px}
+.kachel.os .k-info{display:none}
+.ohne-box{margin:0;padding:12px 14px;border-radius:10px;background:#EA333C;color:#fff;font-size:14px;line-height:1.45}
+.ohne-box b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
 
 /* Zeitleiste */
 main{padding:32px 0 0}
@@ -270,7 +277,7 @@ function lage() {
 
 function karte(v, chip) {
   return `<button class="karte ${hoch(v) ? "hoch" : "quer"}" type="button" data-spiel="${esc(v.id)}" aria-label="${esc(v.titel)} abspielen">
-    <div class="bild"><img loading="lazy" src="${esc(R + v.thumb)}" alt="">${chip ? `<span class="chip">${esc(chip)}</span>` : ""}${istNeu(v) ? '<span class="neu">NEU</span>' : ""}</div>
+    <div class="bild"><img loading="lazy" src="${esc(R + v.thumb)}" alt="">${v.ohne_sprecher ? '<span class="k-ohne" style="top:auto;bottom:0">Ohne Sprecher<span>Vertonungskontingent war erschöpft</span></span>' : ""}${chip ? `<span class="chip">${esc(chip)}</span>` : ""}${istNeu(v) ? '<span class="neu">NEU</span>' : ""}</div>
     <span class="wz ${v._w}"><i></i>${v._w} · ${esc(v.form)}</span>
     <span class="ti">${esc(v.titel)}</span>
     <span class="mt">${esc(KURZ[v.marke] || "")} · ${esc(v.dauer)}</span>
@@ -283,12 +290,14 @@ function block(kopf, items, chipVon, frisch) {
 }
 
 function kachel(v, gross) {
-  return `<button class="kachel ${hoch(v) ? "h" : "q"}${gross ? " gross" : ""}" type="button" data-spiel="${esc(v.id)}" aria-label="${esc(v.titel)} abspielen">
+  return `<button class="kachel ${hoch(v) ? "h" : "q"}${gross ? " gross" : ""}${v.ohne_sprecher ? " os" : ""}" type="button" data-spiel="${esc(v.id)}" aria-label="${esc(v.titel)} abspielen">
     <img loading="lazy" src="${esc(R + v.thumb)}" alt="">
-    <span class="k-dat">${v._d.getDate()}. ${MON[v._d.getMonth()]}</span>${istNeu(v) ? '<span class="neu">NEU</span>' : ""}
+    ${v.ohne_sprecher ? '<span class="k-ohne">Ohne Sprecher<span>Vertonungskontingent war erschöpft</span></span>' : ""}<span class="k-dat">${v._d.getDate()}. ${MON[v._d.getMonth()]}</span>${istNeu(v) ? '<span class="neu">NEU</span>' : ""}
     <span class="k-info"><span class="wz ${v._w}"><i></i>${v._w} · ${esc(v.form)}</span><span class="k-ti">${esc(v.titel)}</span><span class="k-mt">${esc(KURZ[v.marke] || "")} · ${esc(v.dauer)}</span></span>
   </button>`;
 }
+const mitSprecherQuer = v => (!hoch(v) && !v.ohne_sprecher) ? 1 : 0;
+const erstesMit = () => V.find(v => mitSprecherQuer(v));
 function mosaik(L) {
   const g = new Date(heute); g.setMonth(g.getMonth() - 6);
   const M = new Map();
@@ -297,7 +306,8 @@ function mosaik(L) {
   let h = "";
   for (const items of M.values()) {
     const d = items[0]._d;
-    h += `<section class="monat"><div class="monat-kopf"><h3>${MON[d.getMonth()]} ${d.getFullYear()}</h3><span>${items.length} ${items.length === 1 ? "Video" : "Videos"}</span></div><div class="mosaik">${items.map(v => kachel(v, istNeu(v) || v === V[0])).join("")}</div></section>`;
+    items.sort((a, b) => (mitSprecherQuer(b) - mitSprecherQuer(a)) || (b._d - a._d));
+    h += `<section class="monat"><div class="monat-kopf"><h3>${MON[d.getMonth()]} ${d.getFullYear()}</h3><span>${items.length} ${items.length === 1 ? "Video" : "Videos"}</span></div><div class="mosaik">${items.map(v => kachel(v, !v.ohne_sprecher && (istNeu(v) || v === erstesMit()))).join("")}</div></section>`;
   }
   return h;
 }
@@ -349,6 +359,7 @@ function spiele(id) {
   document.getElementById("sp-in").innerHTML = `<div class="sp-vid"><video controls autoplay playsinline poster="${esc(R + v.thumb)}" src="${esc(R + v.video)}"></video></div>
     <div class="sp-info"><span class="wz ${v._w}"><i></i>${v._w} · ${esc(v.form)}</span><h3>${esc(v.titel)}</h3>
     <span class="meta">${esc(KURZ[v.marke] || "")} · ${hoch(v) ? "9:16" : "16:9"} · ${esc(v.dauer)} · ${esc(langDatum(v._d))}${v.zeit ? ", " + esc(v.zeit) + " Uhr" : ""}</span>
+    ${v.ohne_sprecher ? '<p class="ohne-box"><b>Ohne Sprecher</b>Das Kontingent für die Sprachsynthese war erschöpft. Das Sprecher-Skript liegt vor und kann nachvertont werden.</p>' : ""}
     ${v.teaser ? `<p>${esc(v.teaser)}</p>` : ""}${v.quellen ? `<span class="sp-q">Quellen: ${esc(v.quellen)}</span>` : ""}
     <div class="knoepfe">${v.paket ? `<button class="k1" type="button" data-paket="${esc(v.id)}">${DL}Paket laden · ${esc(v.paket.mb)} MB</button>` : ""}<a class="k2" href="${esc(R + "#" + v.id)}">Auf der Videoseite</a></div></div>`;
   dlg.showModal();
