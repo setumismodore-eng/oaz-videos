@@ -127,6 +127,19 @@ header nav a{padding:12px 0;color:var(--mute)}
 @media (max-width:720px){.mod{padding:12vh 0}.row,.row.rev{flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:28px;margin-top:28px}.vid{order:-1;flex:none;width:100%}.txt{flex:none}}
 </style>
 
+<style>
+.vid .player{box-shadow:0 0 0 1px color-mix(in srgb,var(--c) 45%,transparent),0 30px 90px color-mix(in srgb,var(--c) 14%,transparent),0 30px 80px rgba(0,0,0,.5)}
+.vid .player::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:14px;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--c) 60%,transparent);background:linear-gradient(to top,rgba(8,9,11,.55),transparent 35%)}
+.vid .player.on::after{display:none}
+.vid .play{z-index:2;left:50%;right:auto;bottom:22px;transform:translateX(-50%);width:auto;height:52px;padding:0 20px 0 16px;border:none;border-radius:999px;background:var(--c);color:#08090B;display:flex;align-items:center;gap:10px;font:600 15px/1 Inter,system-ui,sans-serif;white-space:nowrap;box-shadow:0 12px 36px rgba(0,0,0,.5);backdrop-filter:none;transition:transform .25s,box-shadow .25s}
+.vid .play svg{width:14px;height:16px}
+.vid .play em{font:500 13px/1 "JetBrains Mono",monospace;font-style:normal;opacity:.7;padding-left:10px;border-left:1px solid rgba(8,9,11,.3)}
+.vid .play:hover{transform:translateX(-50%) scale(1.04);box-shadow:0 16px 44px rgba(0,0,0,.6)}
+.vid .play::before{content:"";position:absolute;inset:-6px;border-radius:999px;border:1.5px solid var(--c);opacity:0;animation:ring 2.6s ease-out infinite}
+@keyframes ring{0%{opacity:.6;transform:scale(.96)}70%,100%{opacity:0;transform:scale(1.12)}}
+@media (prefers-reduced-motion:reduce){.vid .play::before{animation:none}}
+@media (max-width:720px){.vid .play{height:46px;font-size:14px;bottom:16px}}
+</style>
 <section id="take" class="mod" style="--c:var(--take)">
 <div class="wrap">
 <div class="tag mono in">/01 · Echtzeit-Reports, Stand-ups und Kommentare aus Handyclips</div>
@@ -138,7 +151,7 @@ header nav a{padding:12px 0;color:var(--mute)}
 <p class="in">Genauso entstehen Kommentare und längere Reports mit Aufsager, O-Tönen und Infografiken.</p>
 </div>
 <figure class="vid">
-<div class="player" data-m="../videos/notl/take-live-handy-4x5.mp4" data-mp="img/take_ui_45.jpg"><video src="../videos/notl/take-live-handy.mp4" poster="img/take_ui.jpg" preload="none" playsinline controls></video><button class="play" aria-label="Video Take LIVE vom Handy abspielen"><svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20"><path d="M2 1.5v17L16.5 10z" fill="currentColor"/></svg></button></div>
+<div class="player" data-m="../videos/notl/take-live-handy-4x5.mp4" data-mp="img/take_ui_45.jpg"><video src="../videos/notl/take-live-handy.mp4" poster="img/take_ui.jpg" preload="none" playsinline controls></video><button class="play" aria-label="Video Take LIVE vom Handy abspielen"><svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20"><path d="M2 1.5v17L16.5 10z" fill="currentColor"/></svg><span>Video abspielen</span><em>0:38</em></button></div>
 </figure>
 </div>
 <div class="exs">
@@ -197,21 +210,21 @@ header nav a{padding:12px 0;color:var(--mute)}
 <div class="name in">TALK</div>
 <div class="row rev">
 <figure class="vid">
-<div class="player" data-m="../videos/notl/talk-4x5.mp4" data-mp="img/talk_scene_45.jpg"><video src="../videos/notl/talk.mp4" poster="img/talk_scene.jpg" preload="none" playsinline controls></video><button class="play" aria-label="Video TALK abspielen"><svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20"><path d="M2 1.5v17L16.5 10z" fill="currentColor"/></svg></button></div>
+<div class="player" data-m="../videos/notl/talk-4x5.mp4" data-mp="img/talk_scene_45.jpg"><video src="../videos/notl/talk.mp4" poster="img/talk_scene.jpg" preload="none" playsinline controls></video><button class="play" aria-label="Video TALK abspielen"><svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20"><path d="M2 1.5v17L16.5 10z" fill="currentColor"/></svg><span>Video abspielen</span><em>0:39</em></button></div>
 </figure>
 <div class="txt">
 <h2 class="in">Clips aus langen Aufnahmen</h2>
 <p class="in">Für Podcasts, Interviews und Podiumsgespräche. TALK schreibt ab, erkennt die Sprecher und wählt Ausschnitte – daraus werden Clipouts (16:9) und Shorts (9:16) mit Titel, Thumbnail, Namensbalken und Untertiteln. Gerendert wird nach Prüfung durch die Redaktion.</p>
 </div>
 </div>
-<div class="deck in" style="--c:var(--talk)" aria-roledescription="Slidedeck" aria-label="UI-Walkthrough TALK">
-<div class="dh"><span class="mono dl"><b>UI-WALKTHROUGH</b> · TALK</span><div class="ctl"><button class="sp" aria-label="Vorherige Folie"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M13 8H3M7 4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><button class="sn" aria-label="Nächste Folie"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="cnt mono" aria-live="polite">1 / 7</span></div></div>
+<div class="deck in" style="--c:var(--talk)" aria-roledescription="Slidedeck" aria-label="UI-Rundgang TALK">
+<div class="dh"><span class="mono dl"><b>UI-RUNDGANG</b> · TALK</span><div class="ctl"><button class="sp" aria-label="Vorherige Folie"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M13 8H3M7 4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><button class="sn" aria-label="Nächste Folie"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="cnt mono" aria-live="polite">1 / 7</span></div></div>
 <div class="view"><div class="track" tabindex="0">
 <figure class="slide" aria-label="Titel"><div class="stage tslide"><div class="tin">
-<p class="tt">Vom Gespräch<br><span>zum Paket</span></p>
-<p class="tl">Aus Interview, Podium oder Pressekonferenz werden Langfassung, Clipouts und Shorts – ohne Timeline.</p>
+<p class="tt">UI-Rundgang<br><span>TALK</span></p>
+<p class="tl">6 Schritte durch die Oberfläche</p>
 <p class="mono tp">Aufnahme <span class="sep">→</span> Abnahme <span class="sep">→</span> Paket</p>
-</div></div><figcaption><span class="n mono">00</span><div><h3>6 Schritte durch die Oberfläche</h3><p>Mit den Pfeilen blättern – auf dem Handy wischen.</p></div><span class="ph mono"></span></figcaption></figure>
+</div></div><figcaption><span class="n mono">00</span><div><h3>Übersicht</h3><p>Mit den Pfeilen blättern – auf dem Handy wischen.</p></div><span class="ph mono"></span></figcaption></figure>
 <figure class="slide" aria-label="Schritt 1 von 6"><div class="stage"><a href="img/talk-schritt-1.jpg" target="_blank" rel="noopener" aria-label="Bild groß öffnen"><img src="img/talk-schritt-1.jpg" alt="Startseite von TALK: Ablagefläche „Aufnahme hineinziehen“ und die Karte „Angaben zum Video“ mit Fokusfeld" loading="lazy" width="1600" height="1000"></a></div><figcaption><span class="n mono">01</span><div><h3>Aufnahme hineinziehen</h3><p>Interview, Podium oder Pressekonferenz ablegen, bis drei Stunden. Dazu die Angaben zum Video und auf Wunsch ein Fokus.</p></div><span class="ph mono">AUFNAHME</span></figcaption></figure>
 <figure class="slide" aria-label="Schritt 2 von 6"><div class="stage"><a href="img/talk-schritt-2.jpg" target="_blank" rel="noopener" aria-label="Bild groß öffnen"><img src="img/talk-schritt-2.jpg" alt="TALK mit geladener Podiumsaufnahme, laufender Abschrift, Themenvorschlägen und drei erkannten Personen" loading="lazy" width="1600" height="1000"></a></div><figcaption><span class="n mono">02</span><div><h3>TALK erkennt Personen und Themen</h3><p>Während die Abschrift läuft, erkennt TALK die Personen im Bild und schlägt Themen aus dem Gespräch vor.</p></div><span class="ph mono">AUFNAHME</span></figcaption></figure>
 <figure class="slide" aria-label="Schritt 3 von 6"><div class="stage"><a href="img/talk-schritt-3.jpg" target="_blank" rel="noopener" aria-label="Bild groß öffnen"><img src="img/talk-schritt-3.jpg" alt="Verarbeitung: Ausschnitte in 16:9 und 9:16, darunter die Zeitleiste mit markierten Momenten, rechts die Arbeitsschritte" loading="lazy" width="1600" height="1000"></a></div><figcaption><span class="n mono">03</span><div><h3>Die Vorschläge entstehen von selbst</h3><p>TALK findet die stärksten Momente, schneidet Clipouts und Shorts und setzt Untertitel. Die Seite darf geschlossen werden.</p></div><span class="ph mono">AUFNAHME</span></figcaption></figure>
@@ -233,17 +246,17 @@ header nav a{padding:12px 0;color:var(--mute)}
 <p class="in">AUTO prüft regelmäßig die Artikel von BLZ und OAZ und schlägt geeignete Themen vor. Dann schreibt es das Skript, prüft die Fakten, erstellt Infografiken und Sprachaufnahme und rendert – ohne Drehmaterial.</p>
 </div>
 <figure class="vid">
-<div class="player"><video src="../videos/notl/auto.mp4" poster="img/auto_scene.jpg" preload="none" playsinline controls></video><button class="play" aria-label="Video AUTO abspielen"><svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20"><path d="M2 1.5v17L16.5 10z" fill="currentColor"/></svg></button></div>
+<div class="player"><video src="../videos/notl/auto.mp4" poster="img/auto_scene.jpg" preload="none" playsinline controls></video><button class="play" aria-label="Video AUTO abspielen"><svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20"><path d="M2 1.5v17L16.5 10z" fill="currentColor"/></svg><span>Video abspielen</span><em>1:08</em></button></div>
 </figure>
 </div>
-<div class="deck in" style="--c:var(--auto)" aria-roledescription="Slidedeck" aria-label="UI-Walkthrough AUTO">
-<div class="dh"><span class="mono dl"><b>UI-WALKTHROUGH</b> · AUTO</span><div class="ctl"><button class="sp" aria-label="Vorherige Folie"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M13 8H3M7 4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><button class="sn" aria-label="Nächste Folie"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="cnt mono" aria-live="polite">1 / 7</span></div></div>
+<div class="deck in" style="--c:var(--auto)" aria-roledescription="Slidedeck" aria-label="UI-Rundgang AUTO">
+<div class="dh"><span class="mono dl"><b>UI-RUNDGANG</b> · AUTO</span><div class="ctl"><button class="sp" aria-label="Vorherige Folie"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M13 8H3M7 4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><button class="sn" aria-label="Nächste Folie"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="cnt mono" aria-live="polite">1 / 7</span></div></div>
 <div class="view"><div class="track" tabindex="0">
 <figure class="slide" aria-label="Titel"><div class="stage tslide"><div class="tin">
-<p class="tt">Vom Vorschlag<br><span>zum Video</span></p>
-<p class="tl">Aus einem Artikel wird ein Infografik-Video – vom Vorschlag bis zum fertigen Render, ohne Timeline.</p>
+<p class="tt">UI-Rundgang<br><span>AUTO</span></p>
+<p class="tl">6 Schritte durch die Oberfläche</p>
 <p class="mono tp">Vorschlag <span class="sep">→</span> Produktion <span class="sep">→</span> Video</p>
-</div></div><figcaption><span class="n mono">00</span><div><h3>6 Schritte durch die Oberfläche</h3><p>Mit den Pfeilen blättern – auf dem Handy wischen.</p></div><span class="ph mono"></span></figcaption></figure>
+</div></div><figcaption><span class="n mono">00</span><div><h3>Übersicht</h3><p>Mit den Pfeilen blättern – auf dem Handy wischen.</p></div><span class="ph mono"></span></figcaption></figure>
 <figure class="slide" aria-label="Schritt 1 von 6"><div class="stage"><a href="img/auto-schritt-1.jpg" target="_blank" rel="noopener" aria-label="Bild groß öffnen"><img src="img/auto-schritt-1.jpg" alt="AUTO-Übersicht: Vorschlag zum Rentenatlas 2026 aus der BLZ mit 92 Prozent Eignung, darunter ein OAZ-Vorschlag, rechts „Zuletzt fertig“" loading="lazy" width="1600" height="1000"></a></div><figcaption><span class="n mono">01</span><div><h3>Einen Vorschlag wählen</h3><p>Der Vorschlagslauf liest OAZ und BLZ dreimal am Werktag und bewertet, welcher Artikel als Video trägt.</p></div><span class="ph mono">VORSCHLAG</span></figcaption></figure>
 <figure class="slide" aria-label="Schritt 2 von 6"><div class="stage"><a href="img/auto-schritt-2.jpg" target="_blank" rel="noopener" aria-label="Bild groß öffnen"><img src="img/auto-schritt-2.jpg" alt="Fenster für den Rentenatlas-Vorschlag: Template „Infografik BLZ“, Format 16:9, Bilder an, Musik und Footage aus, Knopf „Produktion starten“" loading="lazy" width="1600" height="1000"></a></div><figcaption><span class="n mono">02</span><div><h3>Template und Format festlegen</h3><p>Template, Format und Bausteine wie Bilder, Musik oder Footage wählen, dann die Produktion starten.</p></div><span class="ph mono">VORSCHLAG</span></figcaption></figure>
 <figure class="slide" aria-label="Schritt 3 von 6"><div class="stage"><a href="img/auto-schritt-3.jpg" target="_blank" rel="noopener" aria-label="Bild groß öffnen"><img src="img/auto-schritt-3.jpg" alt="Ansicht „In Arbeit“: Skript, Zahlen geprüft und Stimme fertig, Storyboard entsteht; rechts die ersten Skriptsätze und die Quellen" loading="lazy" width="1600" height="1000"></a></div><figcaption><span class="n mono">03</span><div><h3>Skript, Prüfung und Stimme</h3><p>AUTO schreibt das Skript aus dem Artikel, prüft jede Zahl an mehreren Quellen und vertont den Text.</p></div><span class="ph mono">PRODUKTION</span></figcaption></figure>
