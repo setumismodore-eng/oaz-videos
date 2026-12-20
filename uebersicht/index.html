@@ -59,6 +59,33 @@ h1{margin:0;font-size:clamp(32px,4vw,54px);line-height:1.04;font-weight:800;lett
 .zahl b{font-size:22px;font-weight:700;line-height:1.1}
 .zahl span{font-size:11px;color:var(--mu)}
 
+/* Ansicht */
+.kopfzeile{align-items:center}
+.umschalt{margin-left:auto;display:flex;gap:2px;background:rgba(255,255,255,.06);border-radius:999px;padding:3px}
+.umschalt button{border:0;background:none;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:600;color:var(--mu2);cursor:pointer}
+.umschalt button[aria-pressed="true"]{background:var(--tx);color:var(--bg)}
+
+/* Mosaik */
+.monat{container-type:inline-size;padding:0 var(--pad) 40px}
+.monat-kopf{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
+.monat-kopf h3{margin:0;font-size:17px;font-weight:700}
+.monat-kopf span{font-size:12px;color:var(--mu)}
+.mosaik{--sp:12;--g:10px;display:grid;grid-template-columns:repeat(var(--sp),minmax(0,1fr));gap:var(--g);grid-auto-flow:row dense;grid-auto-rows:calc(((100cqw - (var(--sp) - 1) * var(--g)) / var(--sp) * 3 + 2 * var(--g)) * 9 / 16)}
+.kachel{position:relative;border:0;padding:0;margin:0;border-radius:8px;overflow:hidden;background:#161A22;cursor:pointer;text-align:left;color:var(--tx);transition:transform .25s ease,box-shadow .25s ease}
+.kachel.q{grid-column:span 3}.kachel.h{grid-column:span 1}
+.kachel.q.gross{grid-column:span 6;grid-row:span 2}.kachel.h.gross{grid-column:span 2;grid-row:span 2}
+.kachel img,.kachel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.kachel:hover,.kachel:focus-visible{transform:scale(1.03);z-index:2;box-shadow:0 18px 40px rgba(0,0,0,.6)}
+.k-dat{position:absolute;left:6px;top:6px;z-index:1;background:rgba(11,13,18,.82);font-size:10px;font-weight:600;padding:3px 6px;border-radius:4px}
+.kachel .neu{position:absolute;right:6px;top:6px;z-index:1;font-size:9px;padding:3px 5px;border-radius:3px}
+.k-info{position:absolute;left:0;right:0;bottom:0;z-index:1;display:flex;flex-direction:column;gap:4px;padding:28px 10px 9px;background:linear-gradient(0deg,rgba(11,13,18,.95),rgba(11,13,18,0));opacity:0;transition:opacity .2s}
+.kachel:hover .k-info,.kachel:focus-visible .k-info,.kachel.gross .k-info{opacity:1}
+.k-ti{font-size:13px;font-weight:600;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.kachel.gross .k-ti{font-size:17px;-webkit-line-clamp:3}
+.kachel.h:not(.gross) .k-ti{font-size:11px;-webkit-line-clamp:3}
+.kachel.h:not(.gross) .wz{display:none}
+.k-mt{font-size:11px;color:var(--mu2)}
+
 /* Zeitleiste */
 main{padding:32px 0 0}
 .kopfzeile{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding:0 var(--pad) 28px}
@@ -114,6 +141,11 @@ dialog::backdrop{background:rgba(5,5,7,.82);backdrop-filter:blur(6px)}
 .zu{position:sticky;top:12px;float:right;margin:12px 12px 0 0;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.55);display:grid;place-items:center;cursor:pointer;z-index:2}
 
 @media (max-width:900px){
+  .mosaik{--sp:4;--g:6px}
+  .kachel.q.gross{grid-column:span 3;grid-row:span 1}
+  .kachel.h.gross{grid-column:span 1;grid-row:span 1}
+  .k-info{display:none}
+  .umschalt{margin-left:0}
   :root{--pad:18px}
   .kopf{position:relative;height:auto;flex-wrap:wrap;padding-top:12px;padding-bottom:12px;gap:10px;background:var(--bg)}
   .kopf .sp{display:none}.trenn{display:none}
@@ -153,7 +185,7 @@ dialog::backdrop{background:rgba(5,5,7,.82);backdrop-filter:blur(6px)}
 <section class="lage" id="lage" aria-label="Lage"></section>
 
 <main>
-  <div class="kopfzeile"><h2>Neueste zuerst</h2><span>nach Tagen</span></div>
+  <div class="kopfzeile"><h2 id="ansicht-h">Alle Videos</h2><span id="ansicht-u">letzte sechs Monate</span><div class="umschalt" role="group" aria-label="Ansicht"><button type="button" data-ansicht="mosaik">Mosaik</button><button type="button" data-ansicht="tage">Nach Tagen</button></div></div>
   <div id="liste"></div>
   <div class="mehr" id="mehr" hidden><button type="button" id="mehr-k"></button></div>
 </main>
@@ -188,7 +220,8 @@ const langDatum = d => `${d.getDate()}. ${MON[d.getMonth()]} ${d.getFullYear()}`
 const werkzeug = v => v.werkzeug || WERKZEUG[v.form] || "AUTO";
 const hoch = v => (v.format || "").startsWith("9");
 
-let V = [], fw = "", fm = "", q = "", zeigeAlt = false, neuSeit = null;
+let V = [], fw = "", fm = "", q = "", zeigeAlt = false, neuSeit = null, ansicht = "mosaik";
+try { ansicht = localStorage.getItem("notl-pakete-ansicht") || "mosaik"; } catch (e) {}
 
 /* „Neu seit dem letzten Besuch“: pro Browser gemerkt; beim ersten Besuch gelten die letzten drei Tage als neu. */
 function merkeBesuch(neueste) {
@@ -248,8 +281,31 @@ function block(kopf, items, chipVon, frisch) {
     <div class="reihe-w"><button class="pfeil li" type="button" aria-label="Zurück blättern" data-blatt="-1"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F2F1EE" stroke-width="2" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><div class="reihe">${items.map(v => karte(v, chipVon(v))).join("")}</div><button class="pfeil re" type="button" aria-label="Weiter blättern" data-blatt="1"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F2F1EE" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div></section>`;
 }
 
+function kachel(v, gross) {
+  return `<button class="kachel ${hoch(v) ? "h" : "q"}${gross ? " gross" : ""}" type="button" data-spiel="${esc(v.id)}" aria-label="${esc(v.titel)} abspielen">
+    <img loading="lazy" src="${esc(R + v.thumb)}" alt="">
+    <span class="k-dat">${v._d.getDate()}. ${MON[v._d.getMonth()]}</span>${istNeu(v) ? '<span class="neu">NEU</span>' : ""}
+    <span class="k-info"><span class="wz ${v._w}"><i></i>${v._w} · ${esc(v.form)}</span><span class="k-ti">${esc(v.titel)}</span><span class="k-mt">${esc(KURZ[v.marke] || "")} · ${esc(v.dauer)}</span></span>
+  </button>`;
+}
+function mosaik(L) {
+  const g = new Date(heute); g.setMonth(g.getMonth() - 6);
+  const M = new Map();
+  for (const v of L) { if (v._d < g) continue; const k = v._d.getFullYear() * 100 + v._d.getMonth(); if (!M.has(k)) M.set(k, []); M.get(k).push(v); }
+  if (!M.size) return '<p class="leer">In den letzten sechs Monaten nichts gefunden.</p>';
+  let h = "";
+  for (const items of M.values()) {
+    const d = items[0]._d;
+    h += `<section class="monat"><div class="monat-kopf"><h3>${MON[d.getMonth()]} ${d.getFullYear()}</h3><span>${items.length} ${items.length === 1 ? "Video" : "Videos"}</span></div><div class="mosaik">${items.map(v => kachel(v, istNeu(v) || v === V[0])).join("")}</div></section>`;
+  }
+  return h;
+}
 function liste() {
   const L = gefiltert(), el = document.getElementById("liste");
+  document.querySelectorAll("[data-ansicht]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.ansicht === ansicht)));
+  document.getElementById("ansicht-h").textContent = ansicht === "mosaik" ? "Alle Videos" : "Neueste zuerst";
+  document.getElementById("ansicht-u").textContent = ansicht === "mosaik" ? "letzte sechs Monate" : "nach Tagen";
+  if (ansicht === "mosaik") { el.innerHTML = L.length ? mosaik(L) : '<p class="leer">Nichts gefunden.</p>'; document.getElementById("mehr").hidden = true; return; }
   if (!L.length) { el.innerHTML = '<p class="leer">Nichts gefunden.</p>'; document.getElementById("mehr").hidden = true; return; }
   const grenze = new Date(V[0]._d); grenze.setDate(grenze.getDate() - TAGE_EINZELN);
   const tage = new Map(), monate = new Map();
@@ -278,9 +334,9 @@ function liste() {
 /* Vorschau beim Darüberfahren (nicht bei „Bewegung reduzieren“ oder Datensparmodus) */
 if (!REDUZ) {
   document.addEventListener("pointerover", e => {
-    const k = e.target.closest(".karte"); if (!k || k.querySelector("video")) return;
+    const k = e.target.closest(".karte,.kachel"); if (!k || k.querySelector("video")) return;
     const v = V.find(x => x.id === k.dataset.spiel); if (!v) return;
-    const t = setTimeout(() => { const el = document.createElement("video"); el.muted = true; el.loop = true; el.playsInline = true; el.src = R + v.video; k.querySelector(".bild").appendChild(el); el.play().catch(() => {}); }, 450);
+    const t = setTimeout(() => { const el = document.createElement("video"); el.muted = true; el.loop = true; el.playsInline = true; el.src = R + v.video; (k.querySelector(".bild") || k).insertBefore(el, (k.querySelector(".bild") || k).querySelector("img").nextSibling); el.play().catch(() => {}); }, 450);
     k.addEventListener("pointerleave", () => { clearTimeout(t); const el = k.querySelector("video"); if (el) { el.pause(); el.remove(); } }, { once: true });
   });
 }
@@ -314,7 +370,8 @@ async function paket(b, v) {
 }
 
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-paket],[data-spiel],[data-w],[data-m],[data-blatt],#mehr-k"); if (!t) return;
+  const t = e.target.closest("[data-paket],[data-spiel],[data-w],[data-m],[data-blatt],[data-ansicht],#mehr-k"); if (!t) return;
+  if (t.dataset.ansicht) { ansicht = t.dataset.ansicht; try { localStorage.setItem("notl-pakete-ansicht", ansicht); } catch (e) {} liste(); return; }
   if (t.dataset.paket) { const v = V.find(x => x.id === t.dataset.paket); if (v && v.paket) paket(t, v); return; }
   if (t.dataset.spiel) { spiele(t.dataset.spiel); return; }
   if (t.dataset.blatt) { const r = t.parentElement.querySelector(".reihe"); r.scrollBy({ left: Number(t.dataset.blatt) * r.clientWidth * 0.8, behavior: REDUZ ? "auto" : "smooth" }); return; }
