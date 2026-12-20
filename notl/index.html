@@ -42,8 +42,15 @@ header nav a{padding:12px 0;color:var(--mute)}
 
 <style>
 #top{position:relative;overflow:hidden;min-height:100vh;display:grid;place-items:center;padding:96px 24px 120px}
-#top::before{content:"";position:absolute;inset:-4%;background:url(img/mosaik.jpg) center/cover;opacity:.09;filter:saturate(.7) brightness(.8);-webkit-mask-image:radial-gradient(ellipse 75% 70% at 50% 50%,#000 30%,transparent 100%);mask-image:radial-gradient(ellipse 75% 70% at 50% 50%,#000 30%,transparent 100%);animation:drift 40s ease-in-out infinite alternate}
-#top::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 55% 50% at 50% 50%,rgba(8,9,11,.85),rgba(8,9,11,.35) 80%)}
+.wall{position:absolute;inset:0;perspective:900px;perspective-origin:50% 20%;overflow:hidden;pointer-events:none}
+.plane{position:absolute;left:50%;top:50%;width:max(170vw,1500px);aspect-ratio:1800/1461;background:url(img/mosaik.jpg) center/cover;opacity:.5;transform:translate(-50%,-42%) rotateX(42deg) rotateZ(-9deg);-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 30%,#000 80%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,#000 30%,#000 80%,transparent 100%);animation:drift 60s linear infinite alternate}
+@keyframes drift{to{transform:translate(-50%,-48%) rotateX(42deg) rotateZ(-9deg)}}
+#top::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 48% 46% at 50% 50%,rgba(8,9,11,.82),rgba(8,9,11,.25) 85%),linear-gradient(to bottom,rgba(8,9,11,.6),transparent 25%,transparent 75%,var(--bg))}
+.toc{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:clamp(32px,4vw,48px) auto 0;padding:0;list-style:none;opacity:0;animation:fade 1s 1.2s forwards}
+.toc a{display:flex;align-items:baseline;gap:10px;min-height:44px;padding:12px 18px;border-radius:999px;border:1px solid rgba(242,241,238,.14);background:rgba(8,9,11,.55);backdrop-filter:blur(8px);font-size:13px;letter-spacing:.04em;color:var(--ink);transition:border-color .3s,background .3s}
+.toc a:hover{border-color:var(--c);background:rgba(8,9,11,.8)}
+.toc i{font-style:normal;color:var(--c)}
+@media (max-width:720px){.toc{display:grid;grid-template-columns:1fr 1fr;max-width:340px}.toc li:last-child{grid-column:1/-1}.toc a{justify-content:center}}
 .mark{position:relative;z-index:1}
 @keyframes drift{to{transform:scale(1.06) translateY(-1.5%)}}
 .mark{text-align:center}
@@ -54,12 +61,20 @@ header nav a{padding:12px 0;color:var(--mute)}
 @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .lead{margin:clamp(44px,5.5vw,72px) auto 0;max-width:720px;font-size:clamp(17px,1.9vw,21px);color:var(--soft);opacity:0;animation:fade 1s .95s forwards}
 .lead b{font-weight:700}
-@media (prefers-reduced-motion:reduce){.word span,.lead{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.word span,.lead,.toc{opacity:1;transform:none;animation:none}.plane{animation:none}}
 </style>
 <section id="top">
+<div class="wall" aria-hidden="true"><div class="plane"></div></div>
 <div class="mark">
 <h1 class="word" aria-label="NO/TL"><span>N</span><span>O</span><span>/</span><span>T</span><span>L</span></h1>
 <p class="lead">Mit NO/TL entsteht aus redaktionellem Content einfach und automatisch Videocontent – aus Handyclips, Gesprächsaufnahmen oder Artikeln, fertig geschnitten, betitelt, untertitelt und im Design der Marke. Drei Werkzeuge: <b style="color:var(--take)">TAKE</b>, <b style="color:var(--talk)">TALK</b> und <b style="color:var(--auto)">AUTO</b>.</p>
+<ul class="toc mono" aria-label="Inhalt">
+<li><a href="#take" style="--c:var(--take)"><i>01</i>TAKE</a></li>
+<li><a href="#talk" style="--c:var(--talk)"><i>02</i>TALK</a></li>
+<li><a href="#auto" style="--c:var(--auto)"><i>03</i>AUTO</a></li>
+<li><a href="#uebersicht" style="--c:var(--ink)"><i>04</i>ÜBERSICHT</a></li>
+<li><a href="#technik" style="--c:var(--mute)"><i>05</i>TOKEN-EFFIZIENZ</a></li>
+</ul>
 </div>
 </section>
 
@@ -77,7 +92,7 @@ header nav a{padding:12px 0;color:var(--mute)}
 .mod{position:relative;overflow:hidden;padding:18vh 0 16vh;border-top:1px solid var(--line);background:radial-gradient(ellipse 70% 55% at 12% 8%,color-mix(in srgb,var(--c) 14%,transparent),transparent 70%),radial-gradient(ellipse 60% 50% at 92% 85%,color-mix(in srgb,var(--c) 9%,transparent),transparent 70%)}
 #take .txt{scroll-margin-top:84px}
 .mod .wrap{position:relative}
-.tag{font-size:13px;color:var(--c)}
+.tag{font-size:14px;line-height:1.5;letter-spacing:.01em;color:var(--c);max-width:60ch}
 .name{font-size:clamp(64px,10vw,140px);font-weight:900;letter-spacing:-.05em;line-height:.85;color:var(--c);margin-top:14px}
 .row{margin-top:8vh;display:flex;flex-wrap:wrap;gap:56px;align-items:center}
 .row.rev{flex-wrap:wrap-reverse}
@@ -89,12 +104,14 @@ header nav a{padding:12px 0;color:var(--mute)}
 .player video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;transform:scale(calc(1.12 - var(--r,1) * .12))}
 .play{position:absolute;right:20px;bottom:20px;width:56px;height:56px;border-radius:50%;border:1.5px solid rgba(242,241,238,.9);background:rgba(8,9,11,.4);color:var(--ink);display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(6px)}
 .player.on .play{display:none}
-.exs{margin-top:12vh;max-width:920px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.exs{margin-top:12vh;max-width:680px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
 .ex{margin:0}
-.lab{font-size:12px;color:var(--mute);margin-bottom:12px}
+.lab{font-size:12px;color:var(--c);margin-bottom:6px}
+.ext{font-size:15px;line-height:1.4;color:var(--soft);margin-bottom:14px;min-height:2.8em}
+.ex{scroll-margin-top:96px}
 .player.tall video{aspect-ratio:9/16}
 @media (max-width:720px){.player[data-m] video{aspect-ratio:4/5}}
-@media (max-width:720px){.exs{grid-template-columns:repeat(3,minmax(70%,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.ex{scroll-snap-align:start}}
+@media (max-width:720px){.exs{grid-template-columns:1fr;gap:9vh}.ex{scroll-margin-top:104px}.ex .player.tall{max-width:min(100%,calc((100svh - 190px) * 9 / 16));margin:0 auto}.ext{min-height:0}}
 .in{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.1,1),transform .9s cubic-bezier(.2,.7,.1,1)}
 .in.seen{opacity:1;transform:none}
 .in:nth-child(2){transition-delay:.08s}.in:nth-child(3){transition-delay:.16s}.in:nth-child(4){transition-delay:.24s}
@@ -104,7 +121,7 @@ header nav a{padding:12px 0;color:var(--mute)}
 
 <section id="take" class="mod" style="--c:var(--take)">
 <div class="wrap">
-<div class="tag mono in">/01 · AUS HANDYCLIPS</div>
+<div class="tag mono in">/01 · Echtzeit-Reports, Stand-ups und Kommentare aus Handyclips</div>
 <div class="name in">TAKE</div>
 <div class="row">
 <div class="txt">
@@ -118,16 +135,15 @@ header nav a{padding:12px 0;color:var(--mute)}
 </div>
 <div class="exs">
 <div class="tag mono in" style="grid-column:1/-1">BEISPIELE</div>
-<figure class="ex in"><div class="lab mono">MOBILE REPORT</div><div class="player tall"><video src="../videos/blz/knesset-wahl-tel-aviv.mp4" poster="../thumbs/blz/knesset-wahl-tel-aviv.jpg" preload="none" playsinline controls></video><button class="play" aria-label="Beispiel Mobile Report abspielen"><svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20"><path d="M2 1.5v17L16.5 10z" fill="currentColor"/></svg></button></div></figure>
-<figure class="ex in"><div class="lab mono">TAKE LIVE</div><div class="player tall"><video src="../videos/blz/vorort-2009-prenzlauer-berg.mp4" poster="../thumbs/blz/vorort-2009-prenzlauer-berg.jpg" preload="none" playsinline controls></video><button class="play" aria-label="Beispiel Take LIVE abspielen"><svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20"><path d="M2 1.5v17L16.5 10z" fill="currentColor"/></svg></button></div></figure>
-<figure class="ex in"><div class="lab mono">KOMMENTAR</div><div class="player tall"><video src="../videos/blz/weihnachtszeit-terrorzeit.mp4" poster="../thumbs/blz/weihnachtszeit-terrorzeit.jpg" preload="none" playsinline controls></video><button class="play" aria-label="Beispiel Kommentar abspielen"><svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20"><path d="M2 1.5v17L16.5 10z" fill="currentColor"/></svg></button></div></figure>
+<figure class="ex in"><div class="lab mono">MOBILE REPORT</div><div class="ext">Reportage mit Aufsager und O‑Tönen – Knesset‑Wahl, Tel Aviv</div><div class="player tall"><video src="../videos/blz/knesset-wahl-tel-aviv.mp4" poster="../thumbs/blz/knesset-wahl-tel-aviv.jpg" preload="none" playsinline controls></video><button class="play" aria-label="Beispiel Mobile Report abspielen"><svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20"><path d="M2 1.5v17L16.5 10z" fill="currentColor"/></svg></button></div></figure>
+<figure class="ex in"><div class="lab mono">TAKE LIVE</div><div class="ext">Live-Update direkt vom Ort – Gen‑Z‑Proteste, Prenzlauer Berg</div><div class="player tall"><video src="../videos/blz/vorort-2009-prenzlauer-berg.mp4" poster="../thumbs/blz/vorort-2009-prenzlauer-berg.jpg" preload="none" playsinline controls></video><button class="play" aria-label="Beispiel Take LIVE abspielen"><svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20"><path d="M2 1.5v17L16.5 10z" fill="currentColor"/></svg></button></div></figure>
 </div>
 </div>
 </section>
 
 <section id="talk" class="mod" style="--c:var(--talk)">
 <div class="wrap">
-<div class="tag mono in">/02 · AUS LANGEN AUFNAHMEN</div>
+<div class="tag mono in">/02 · Automatische Produktion von Clipouts und Shorts aus Langformaten – Interview, Podcast, Paneltalk</div>
 <div class="name in">TALK</div>
 <div class="row rev">
 <figure class="vid">
@@ -143,7 +159,7 @@ header nav a{padding:12px 0;color:var(--mute)}
 
 <section id="auto" class="mod" style="--c:var(--auto)">
 <div class="wrap">
-<div class="tag mono in">/03 · AUS ARTIKELN</div>
+<div class="tag mono in">/03 · Täglich vollautomatische Produktion von Videos aus veröffentlichten Textartikeln</div>
 <div class="name in">AUTO</div>
 <div class="row">
 <div class="txt">
@@ -167,7 +183,7 @@ header nav a{padding:12px 0;color:var(--mute)}
 </style>
 <section id="uebersicht" class="mod">
 <div class="wrap">
-<div class="tag mono in" style="color:var(--mute)">ÜBERSICHT · NO/TL PAKETE</div>
+<div class="tag mono in" style="color:var(--mute)">/04 · Übersicht der fertigen Pakete</div>
 <div class="row" style="margin-top:3vh">
 <div class="txt">
 <h2 class="in">Alle Videos an einem Ort</h2>
@@ -231,7 +247,9 @@ still.addEventListener('change', frame);
 frame();
 
 nextBtn.addEventListener('click', () => {
-  const stops = [...blocks, phone.matches ? document.querySelector('#take .txt') : null].filter(Boolean);
+  const stops = phone.matches
+    ? [...blocks.filter(b => !b.matches('.exs')), document.querySelector('#take .txt'), ...document.querySelectorAll('.ex')]
+    : blocks;
   const pos = stops.map(b => b.getBoundingClientRect().top + scrollY - (parseFloat(getComputedStyle(b).scrollMarginTop) || 0));
   const y = pos.sort((a, b) => a - b).find(v => v > scrollY + 12);
   scrollTo({ top: y ?? document.documentElement.scrollHeight, behavior: still.matches ? 'auto' : 'smooth' });
