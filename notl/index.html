@@ -46,11 +46,18 @@ header nav a{padding:12px 0;color:var(--mute)}
 .plane{position:absolute;left:50%;top:50%;width:max(170vw,1500px);aspect-ratio:1800/1461;background:url(img/mosaik.jpg) center/cover;opacity:.5;transform:translate(-50%,-42%) rotateX(42deg) rotateZ(-9deg);-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 30%,#000 80%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,#000 30%,#000 80%,transparent 100%);animation:drift 60s linear infinite alternate}
 @keyframes drift{to{transform:translate(-50%,-48%) rotateX(42deg) rotateZ(-9deg)}}
 #top::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 48% 46% at 50% 50%,rgba(8,9,11,.82),rgba(8,9,11,.25) 85%),linear-gradient(to bottom,rgba(8,9,11,.6),transparent 25%,transparent 75%,var(--bg))}
-.toc{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:clamp(32px,4vw,48px) auto 0;padding:0;list-style:none;opacity:0;animation:fade 1s 1.2s forwards}
-.toc a{display:flex;align-items:baseline;gap:10px;min-height:44px;padding:12px 18px;border-radius:999px;border:1px solid rgba(242,241,238,.14);background:rgba(8,9,11,.55);backdrop-filter:blur(8px);font-size:13px;letter-spacing:.04em;color:var(--ink);transition:border-color .3s,background .3s}
-.toc a:hover{border-color:var(--c);background:rgba(8,9,11,.8)}
-.toc i{font-style:normal;color:var(--c)}
-@media (max-width:720px){.toc{display:grid;grid-template-columns:1fr 1fr;max-width:340px}.toc li:last-child{grid-column:1/-1}.toc a{justify-content:center}}
+.toc{margin:clamp(36px,4.5vw,56px) auto 0;max-width:560px;opacity:0;animation:fade 1s 1.2s forwards}
+.tools{display:grid;grid-template-columns:repeat(3,1fr)}
+.tools a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px 16px;position:relative}
+.tools a+a{border-left:1px solid rgba(242,241,238,.12)}
+.tools b{font-size:clamp(20px,2.2vw,26px);font-weight:800;letter-spacing:-.02em;color:var(--c)}
+.tools span{font-size:14px;color:var(--soft)}
+.tools a::after{content:"";position:absolute;left:30%;right:30%;bottom:4px;height:2px;border-radius:2px;background:var(--c);transform:scaleX(0);transition:transform .3s}
+.tools a:hover::after,.tools a:focus-visible::after{transform:none}
+.more{display:flex;justify-content:center;gap:28px;margin-top:22px;padding-top:18px;border-top:1px solid rgba(242,241,238,.1)}
+.more a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:14px;color:var(--mute);transition:color .3s}
+.more a::after{content:"↓";font-size:13px}
+.more a:hover{color:var(--ink)}
 .mark{position:relative;z-index:1}
 @keyframes drift{to{transform:scale(1.06) translateY(-1.5%)}}
 .mark{text-align:center}
@@ -67,14 +74,15 @@ header nav a{padding:12px 0;color:var(--mute)}
 <div class="wall" aria-hidden="true"><div class="plane"></div></div>
 <div class="mark">
 <h1 class="word" aria-label="NO/TL"><span>N</span><span>O</span><span>/</span><span>T</span><span>L</span></h1>
-<p class="lead">Mit NO/TL entsteht aus redaktionellem Content einfach und automatisch Videocontent – aus Handyclips, Gesprächsaufnahmen oder Artikeln, fertig geschnitten, betitelt, untertitelt und im Design der Marke. Drei Werkzeuge: <b style="color:var(--take)">TAKE</b>, <b style="color:var(--talk)">TALK</b> und <b style="color:var(--auto)">AUTO</b>.</p>
-<ul class="toc mono" aria-label="Inhalt">
-<li><a href="#take" style="--c:var(--take)"><i>01</i>TAKE</a></li>
-<li><a href="#talk" style="--c:var(--talk)"><i>02</i>TALK</a></li>
-<li><a href="#auto" style="--c:var(--auto)"><i>03</i>AUTO</a></li>
-<li><a href="#uebersicht" style="--c:var(--ink)"><i>04</i>ÜBERSICHT</a></li>
-<li><a href="#technik" style="--c:var(--mute)"><i>05</i>TOKEN-EFFIZIENZ</a></li>
-</ul>
+<p class="lead">Mit NO/TL entsteht aus redaktionellem Content einfach und automatisch publizierfertiger Videocontent. Je nach Ausgangsmaterial übernimmt <b style="color:var(--take)">TAKE</b>, <b style="color:var(--talk)">TALK</b> oder <b style="color:var(--auto)">AUTO</b>.</p>
+<nav class="toc" aria-label="Inhalt">
+<div class="tools">
+<a href="#take" style="--c:var(--take)"><b>TAKE</b><span>Handyclips</span></a>
+<a href="#talk" style="--c:var(--talk)"><b>TALK</b><span>Langformate</span></a>
+<a href="#auto" style="--c:var(--auto)"><b>AUTO</b><span>Textartikel</span></a>
+</div>
+<div class="more"><a href="#uebersicht">Übersicht der Pakete</a><a href="#technik">Token-Effizienz</a></div>
+</nav>
 </div>
 </section>
 
