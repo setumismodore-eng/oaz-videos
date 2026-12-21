@@ -1,0 +1,29 @@
+# Quellen – DDR-Poliklinik und MVZ (OAZ INFO 16:9, Erklärstück)
+
+Vorlage: Ostdeutsche Allgemeine, Oliver Weinlein, „Nach der Wende abgeschafft, heute 5300-mal kopiert: Die DDR-Poliklinik hat den Westen erobert“, 19.12.2026 – https://ostdeutscheallgemeine.com/article/nach-der-wende-abgeschafft-heute-5300-mal-kopiert-die-ddr-poliklinik-hat-den-westen-erobert-10719863
+Der Artikel war in diesem Lauf nicht abrufbar (Abruf nicht freigegeben). Gearbeitet wurde mit den Angaben im Pult und den Primärquellen unten. Stand der Prüfung: 21.12.2026.
+Erneut geprüft am Produktionstag (21.12.2026): Ein Referenten- oder Gesetzentwurf zur Primärversorgung liegt weiter nicht vor (AOK G+G 8.12.2026 „geplanter Gesetzentwurf“; Tagesspiegel Background 16.12.2026: Gesetz „verzögert sich trotz Ankündigung immer weiter“).
+
+| Zahl / Aussage | Wert | Quelle | Stand |
+| --- | --- | --- | --- |
+| Polikliniken DDR | 626 (darunter 151 Betriebspolikliniken) | Statistisches Jahrbuch der DDR 1990, S. 61–62 (Tabelle wiedergegeben auf https://d-d-r.de/statistik-gesundheitswesen-ddr.html); übereinstimmend Bundesstiftung Aufarbeitung, https://deutsche-einheit-1990.de/ministerien/mfg/umstrukturierung/ („626 Polikliniken, die es 1989 in der DDR gibt“) und Ärzte Zeitung 2.10.2015 | 1989 |
+| Ambulatorien DDR | 1.020 („gut tausend“) | Statistisches Jahrbuch der DDR 1990, S. 61–62; Ärzte Zeitung, 2.10.2015, https://www.aerztezeitung.de/Wirtschaft/Rein-rechtlich-gibt-es-Polikliniken-noch-immer-249268.html | 1989 |
+| Ambulant tätige Ärzte / davon niedergelassen | 20.570 (Vollbeschäftigte) / 341 → 1,7 % (eigene Rechnung) | J. Wasem, Vom staatlichen zum kassenärztlichen System, MPIfG 1997, Abschnitt 2.1.1 (https://pure.mpg.de/rest/items/item_1235677_8/component/file_1235675/content); H. Roth, Dtsch Ärztebl 2009; 106(23) (https://www.aerzteblatt.de/archiv/64910/); 20.570 auch Statistisches Jahrbuch der DDR 1990, S. 374 | 31.12.1989 |
+| Mehr Niedergelassene als Poliklinik-Ärzte | April 1991 | Deutsches Ärzteblatt, „Wende im DDR-Gesundheitswesen 1989/90“, 2006 (https://www.aerzteblatt.de/archiv/wende-im-ddr-gesundheitswesen-1989-90-vom-westen-viel-neues-34297da7-ed27-451d-9ee4-e95cedd9da1f) | 4/1991 |
+| Anteil Ärzte in eigener Praxis, Osten | Ende 1992 93,9 % (gerundet 94 %); Ende 1994 96,7 % (Text: angestellte Ärzte „Ende 1994 nur noch 3 Prozent“) → 97 % | Wasem 1997, Tabelle 2 und Abb. 3; Ärzte Zeitung 2015: „Rund 94 Prozent dieser Ärzte waren 1992 bereits niedergelassen“ | 1992, 1994 |
+| Bestandsschutz | Übergangszulassung nach § 311 SGB V, zunächst bis Ende 1995 | Ärzte Zeitung 2015; Deutsches Ärzteblatt 2006 („Bestandsschutz bis Ende 1995“) | – |
+| Schließungen | „Die Mehrzahl dieser Einrichtungen wird Anfang der 1990er Jahre geschlossen“; poliklinische Einrichtungen Nov. 1990 bis Jan. 1992 −70 % | Bundesstiftung Aufarbeitung (s. o.); Wasem 1997, Abschnitt 3.2.4 | – |
+| MVZ | 2004: 70 · 2025: 5.305 (Reihe 2004–2025 im Modul) | KBV, Statistische Informationen zum Stichtag 31.12.2025, https://www.kbv.de/documents/infothek/zahlen-und-fakten/mvz/mvz_entwicklungen.pdf; Praxisnachricht 12.11.2026 | 31.12.2025 |
+| Ärzte in MVZ | 33.850 Ärzte und Psychotherapeuten („knapp 34.000“), 95 % angestellt | KBV-Praxisnachricht „Zahl der Medizinischen Versorgungszentren leicht gestiegen“, 12.11.2026, https://www.kbv.de/praxis/tools-und-services/praxisnachrichten/2026/11-12/zahl-der-medizinischen-versorgungszentren-leicht-gestiegen | 31.12.2025 |
+| Primärversorgung | Hausarzt erste Anlaufstelle, Facharzt zulasten der Kasse nur mit Überweisung; Ausnahmen Frauen- und Augenärzte (AOK: auch psychotherapeutische Sprechstunden); „frühestens ab 2030“; Teil eines geplanten Gesetzentwurfs, Angaben aus Koalitionskreisen (RND) | dpa in Pharmazeutische Zeitung, 8.12.2026, https://www.pharmazeutische-zeitung.de/ueberweisung-oder-selbst-zahlen-172544/; AOK G+G, 8.12.2026, https://www.aok.de/pp/gg/update/plaene-fuer-primaerversorgung/ | 8.12.2026 |
+
+## Abweichungen und offene Punkte
+- Pult/Bildidee „Start 1.1.2028“: überholt. Nach den Berichten vom 8.12.2026 (dpa, AOK nach RND/Koalitionskreisen) frühestens ab 2030, vorher muss die elektronische Überweisung eingeführt sein. Im Video „frühestens ab 2030“, als Bericht aus der Koalition.
+- Gebühr „rund 50 Euro“ für den direkten Facharztbesuch: nicht beschlossen, keine belastbare Quelle → nicht im Video.
+- Wartezeit 36–41 Tage: nur Ministerangabe in Sekundärquellen → nicht im Video.
+- „5.248 Polikliniken“ (Roth, Ärzteblatt 2009) meint alle poliklinischen Einrichtungen mit Ärzten einschließlich staatlicher Arztpraxen (Wasem 1997) – nicht mit den 626 Polikliniken vergleichbar, nicht verwendet.
+- „Rund 1.650 Polikliniken und Ambulatorien“ (Pult) = 626 + 1.020 = 1.646, passt.
+- bpb nennt 340 statt 341 Niedergelassene; Wasem/Ärzteblatt 341 → 341.
+- 97 % Ende 1994 nach Wasem (96,7 %); Pult nannte dieselbe Zahl.
+- Kinderärzte: in den Berichten keine Ausnahme genannt (Kinderarztpraxen sollen selbst erste Anlaufstelle sein) → nicht im Video.
+- Ein Gesetz- oder Referentenentwurf liegt nach keiner gelesenen Quelle vor (Stand 21.12.2026).
