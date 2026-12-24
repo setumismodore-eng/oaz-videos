@@ -296,7 +296,7 @@ for (const p of players) {
   if (!v || !b) continue;
   v.controls = false;
   b.addEventListener('click', () => {
-    for (const o of players) { const ov = o.querySelector('video'); if (ov !== v && !ov.paused) ov.pause(); }
+    for (const o of players) { const ov = o.querySelector('video'); if (ov && ov !== v && !ov.paused) ov.pause(); }
     p.classList.add('on'); v.controls = true; v.play().catch(() => {});
   });
   v.addEventListener('play', () => { p.classList.add('on'); v.controls = true; });
