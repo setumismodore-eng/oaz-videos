@@ -1,5 +1,28 @@
 [
  {
+  "id": "notl-243e363e00-9x16",
+  "gruppe": "243e363e00",
+  "fassung": "a0f005e7",
+  "werkzeug": "AUTO",
+  "form": "Infografik",
+  "marke": "oaz",
+  "titel": "DDR-Spielzeug: Polizeiwartburg für 31,50 Mark bringt heute bis zu 159 Euro",
+  "teaser": "Ein Spielzeug-Polizeiwartburg kostete in der DDR 31,50 Mark, bei Ebay zahlten Käufer 2026 in einzelnen Verkäufen 143,10 und 159 Euro.",
+  "quellen": "DDR Museum Berlin, Objektdatenbank: Anker Spielzeug Polizeiauto (Wartburg 353); Quittenbaum Kunstauktionen, München, Künstlerseite Hans Brockhage (Hammer Price Schaukelwagen); Katalog Auktion 179A Design",
+  "format": "9x16",
+  "dauer": "1:43",
+  "datum": "29.12.2026",
+  "zeit": "18:30",
+  "video": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-243e363e00-a0f005e7/OAZ_INFO_2026-12_Ddr-Spielzeug_9x16.mp4",
+  "thumb": "uebersicht/notl/notl-243e363e00-9x16.jpg?v=a0f005e7",
+  "paket": {
+   "name": "DDR-Spielzeug-Polizeiwartburg-fuer-31-50-Mark-bringt-heute-bis-zu-159-Euro_Paket.zip",
+   "mb": "15",
+   "url": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-243e363e00-a0f005e7/DDR-Spielzeug-Polizeiwartburg-fuer-31-50-Mark-bringt-heute-bis-zu-159-Euro_Paket.zip",
+   "ohne_videos": false
+  }
+ },
+ {
   "id": "notl-86fc8e24a5-16x9",
   "gruppe": "86fc8e24a5",
   "fassung": "cd8d8cf6",
