@@ -206,7 +206,8 @@ dialog::backdrop{background:rgba(5,5,7,.82);backdrop-filter:blur(6px)}
 </dialog>
 
 <script>
-/* Daten: die Liste VIDEOS der Übersichtsseite (../index.html) – so bleibt diese Seite ohne eigenen Build aktuell. */
+/* Daten: die Liste VIDEOS der Übersichtsseite (../index.html) – so bleibt diese Seite ohne eigenen Build aktuell. Dazu notl.json:
+   Videos, die NO/TL sendet; Video und Paket liegen dort als Release-Dateien (volle Adresse), nur das Vorschaubild im Repo. */
 const R = "../";
 const MON = ["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
 const WT = ["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
@@ -226,6 +227,7 @@ const tageHer = d => Math.round((heute - d) / 864e5);
 const relativ = d => { const t = tageHer(d); return t === 0 ? "Heute" : t === 1 ? "Gestern" : ""; };
 const langDatum = d => `${d.getDate()}. ${MON[d.getMonth()]} ${d.getFullYear()}`;
 const werkzeug = v => v.werkzeug || WERKZEUG[v.form] || "AUTO";
+const adr = p => /^https?:/.test(p) ? p : R + p;
 const hoch = v => (v.format || "").startsWith("9");
 
 let V = [], fw = "", fm = "", q = "", zeigeAlt = false, neuSeit = null, ansicht = "mosaik";
@@ -244,7 +246,9 @@ async function lade() {
   const t = await (await fetch(R + "index.html", { cache: "no-cache" })).text();
   const m = t.match(/const VIDEOS = (\[[\s\S]*?\]);\n/);
   if (!m) throw new Error("keine Daten");
-  V = JSON.parse(m[1]).map(v => ({ ...v, _d: tagVon(v.datum), _w: werkzeug(v) }));
+  let N = [];
+  try { const r = await fetch("notl.json", { cache: "no-cache" }); if (r.ok) N = await r.json(); } catch (e) {}
+  V = JSON.parse(m[1]).concat(N).map(v => ({ ...v, _d: tagVon(v.datum), _w: werkzeug(v) }));
   V.sort((a, b) => b._d - a._d || (b.zeit || "").localeCompare(a.zeit || ""));
   neuSeit = merkeBesuch(V[0]._d);
   const st = t.match(/Stand:\s*([^<]+)</); document.getElementById("stand").textContent = st ? "Stand: " + st[1].trim() : "";
@@ -347,7 +351,7 @@ if (!REDUZ) {
   document.addEventListener("pointerover", e => {
     const k = e.target.closest(".karte,.kachel"); if (!k || k.querySelector("video")) return;
     const v = V.find(x => x.id === k.dataset.spiel); if (!v) return;
-    const t = setTimeout(() => { const el = document.createElement("video"); el.muted = true; el.loop = true; el.playsInline = true; el.src = R + v.video; (k.querySelector(".bild") || k).insertBefore(el, (k.querySelector(".bild") || k).querySelector("img").nextSibling); el.play().catch(() => {}); }, 450);
+    const t = setTimeout(() => { const el = document.createElement("video"); el.muted = true; el.loop = true; el.playsInline = true; el.onerror = () => el.remove(); el.src = adr(v.video); (k.querySelector(".bild") || k).insertBefore(el, (k.querySelector(".bild") || k).querySelector("img").nextSibling); el.play().catch(() => {}); }, 450);
     k.addEventListener("pointerleave", () => { clearTimeout(t); const el = k.querySelector("video"); if (el) { el.pause(); el.remove(); } }, { once: true });
   });
 }
@@ -356,12 +360,16 @@ if (!REDUZ) {
 const dlg = document.getElementById("spieler");
 function spiele(id) {
   const v = V.find(x => x.id === id); if (!v) return;
-  document.getElementById("sp-in").innerHTML = `<div class="sp-vid"><video controls autoplay playsinline poster="${esc(R + v.thumb)}" src="${esc(R + v.video)}"></video></div>
+  document.getElementById("sp-in").innerHTML = `<div class="sp-vid"><video controls autoplay playsinline poster="${esc(R + v.thumb)}" src="${esc(adr(v.video))}"></video></div>
     <div class="sp-info"><span class="wz ${v._w}"><i></i>${v._w} · ${esc(v.form)}</span><h3>${esc(v.titel)}</h3>
     <span class="meta">${esc(KURZ[v.marke] || "")} · ${hoch(v) ? "9:16" : "16:9"} · ${esc(v.dauer)} · ${esc(langDatum(v._d))}${v.zeit ? ", " + esc(v.zeit) + " Uhr" : ""}</span>
     ${v.ohne_sprecher ? '<p class="ohne-box"><b>Ohne Sprecher</b>Das Kontingent für die Sprachsynthese war erschöpft. Das Sprecher-Skript liegt vor und kann nachvertont werden.</p>' : ""}
     ${v.teaser ? `<p>${esc(v.teaser)}</p>` : ""}${v.quellen ? `<span class="sp-q">Quellen: ${esc(v.quellen)}</span>` : ""}
-    <div class="knoepfe">${v.paket ? `<button class="k1" type="button" data-paket="${esc(v.id)}">${DL}Paket laden · ${esc(v.paket.mb)} MB</button>` : ""}<a class="k2" href="${esc(R + "#" + v.id)}">Auf der Videoseite</a></div></div>`;
+    <div class="knoepfe">${v.gruppe ? `<a class="${v.paket ? "k2" : "k1"}" href="${esc(v.video)}">${DL}Video laden</a>` : ""}${v.paket && v.paket.url ? `<a class="k1" href="${esc(v.paket.url)}">${DL}Paket${v.paket.ohne_videos ? " ohne Videos" : ""} laden · ${esc(v.paket.mb)} MB</a>` : v.paket ? `<button class="k1" type="button" data-paket="${esc(v.id)}">${DL}Paket laden · ${esc(v.paket.mb)} MB</button>` : ""}${v.gruppe ? "" : `<a class="k2" href="${esc(R + "#" + v.id)}">Auf der Videoseite</a>`}</div></div>`;
+  /* Spielt der Browser die Release-Datei nicht ab (Safari, iPhone), bleiben Vorschaubild und Download. */
+  const vid = dlg.querySelector("video");
+  if (v.gruppe) vid.addEventListener("error", () => { const b = document.createElement("img"); b.src = R + v.thumb; b.alt = ""; b.style.cssText = "display:block;max-width:100%;max-height:78vh;object-fit:contain"; vid.replaceWith(b);
+    const h = document.createElement("p"); h.textContent = "Dieser Browser spielt das Video hier nicht ab. Es lässt sich laden."; dlg.querySelector(".knoepfe").before(h); }, { once: true });
   dlg.showModal();
 }
 dlg.addEventListener("close", () => { const el = dlg.querySelector("video"); if (el) el.pause(); document.getElementById("sp-in").innerHTML = ""; });
@@ -393,7 +401,7 @@ document.addEventListener("click", e => {
 });
 document.getElementById("q").addEventListener("input", e => { q = e.target.value; if (q) zeigeAlt = true; liste(); });
 
-lade().then(() => { lage(); liste(); }).catch(() => {
+lade().then(() => { lage(); liste(); const id = decodeURIComponent(location.hash.slice(1)); if (id) spiele(id); }).catch(() => {
   document.getElementById("liste").innerHTML = '<p class="leer">Die Videoliste konnte nicht geladen werden. <a href="../" style="text-decoration:underline">Zur Videoseite</a></p>';
 });
 </script>
