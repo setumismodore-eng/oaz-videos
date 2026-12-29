@@ -1,1 +1,25 @@
-[]
+[
+ {
+  "id": "notl-ae4c06b576",
+  "gruppe": "ae4c06b576",
+  "fassung": "876ed58a",
+  "werkzeug": "TAKE",
+  "form": "Live",
+  "marke": "blz",
+  "titel": "Alexanderplatz · Weihnachtsmarkt",
+  "teaser": "Der Weihnachtsmarkt am Alexanderplatz direkt am Berliner Fernsehturm. Nach Einbruch der Dunkelheit leuchten Buden, Fahrgeschäfte und Weihnachtsdekorationen, im Hintergrund der beleuchtete Fernsehturm.",
+  "quellen": "Video: Berliner Zeitung.",
+  "format": "9x16",
+  "dauer": "0:52",
+  "datum": "24.12.2026",
+  "zeit": "14:19",
+  "video": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-ae4c06b576-876ed58a/BLZ_VORORT_2026-12-16_1636_Alexanderplatz_9x16.mp4",
+  "thumb": "uebersicht/notl/notl-ae4c06b576.jpg?v=876ed58a",
+  "paket": {
+   "name": "Alexanderplatz-Weihnachtsmarkt_Paket.zip",
+   "mb": "51",
+   "url": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-ae4c06b576-876ed58a/Alexanderplatz-Weihnachtsmarkt_Paket.zip",
+   "ohne_videos": false
+  }
+ }
+]
