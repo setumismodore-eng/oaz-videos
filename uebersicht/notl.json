@@ -1,5 +1,51 @@
 [
  {
+  "id": "notl-cb6fef8515-16x9",
+  "gruppe": "cb6fef8515",
+  "fassung": "752388c7",
+  "werkzeug": "AUTO",
+  "form": "Infografik",
+  "marke": "blz",
+  "titel": "Mindestens 400 Millionen Euro mehr im Jahr: Was Linke, Grüne und SPD in Berlin vorhaben",
+  "teaser": "Linke, Grüne und SPD wollen in Berlin mindestens 400 Millionen Euro im Jahr mehr einnehmen. Was davon wirklich kommt, ist offen.",
+  "quellen": "Die Linke, Bündnis 90/Die Grünen und SPD Berlin, Mehr gemeinsam, mehr Berlin. Sondierungsergebnis; Yahoo Nachrichten, „Bild“: Rot-Grün-Rot in Berlin will Zweitwohnungssteuer deutlich erhöhen; Tagesspiegel, City-Maut, Anwohnerparken, Radschnellwege: Worauf sich Rot-Grün-Rot für Berlins Verkehr schon geeinigt hat; nd, Anwohnerparken: Berlin lässt Millionen liegen; ZDFheute, Steigende Mieten: Bricht die Berliner Linke ihr Wahlversprechen?; Senatsverwaltung für Finanzen Berlin, Finanzplanung von Berlin 2026 bis 2030",
+  "format": "16x9",
+  "dauer": "1:58",
+  "datum": "29.12.2026",
+  "zeit": "20:15",
+  "video": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-cb6fef8515-752388c7/BLZ_INFO_2026-12_Berlin-Ab-2027_16x9.mp4",
+  "thumb": "uebersicht/notl/notl-cb6fef8515-16x9.jpg?v=752388c7",
+  "paket": {
+   "name": "Berlin-ab-2027-Was-Rot-Gruen-Rot-teurer-macht-und-was-nicht-geht_Paket.zip",
+   "mb": "30",
+   "url": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-cb6fef8515-752388c7/Berlin-ab-2027-Was-Rot-Gruen-Rot-teurer-macht-und-was-nicht-geht_Paket.zip",
+   "ohne_videos": false
+  }
+ },
+ {
+  "id": "notl-cb6fef8515-9x16",
+  "gruppe": "cb6fef8515",
+  "fassung": "752388c7",
+  "werkzeug": "AUTO",
+  "form": "Infografik",
+  "marke": "blz",
+  "titel": "Mindestens 400 Millionen Euro mehr im Jahr: Was Linke, Grüne und SPD in Berlin vorhaben",
+  "teaser": "Linke, Grüne und SPD wollen in Berlin mindestens 400 Millionen Euro im Jahr mehr einnehmen. Was davon wirklich kommt, ist offen.",
+  "quellen": "Die Linke, Bündnis 90/Die Grünen und SPD Berlin, Mehr gemeinsam, mehr Berlin. Sondierungsergebnis; Yahoo Nachrichten, „Bild“: Rot-Grün-Rot in Berlin will Zweitwohnungssteuer deutlich erhöhen; Tagesspiegel, City-Maut, Anwohnerparken, Radschnellwege: Worauf sich Rot-Grün-Rot für Berlins Verkehr schon geeinigt hat; nd, Anwohnerparken: Berlin lässt Millionen liegen; ZDFheute, Steigende Mieten: Bricht die Berliner Linke ihr Wahlversprechen?; Senatsverwaltung für Finanzen Berlin, Finanzplanung von Berlin 2026 bis 2030",
+  "format": "9x16",
+  "dauer": "1:56",
+  "datum": "29.12.2026",
+  "zeit": "20:18",
+  "video": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-cb6fef8515-752388c7/BLZ_INFO_2026-12_Berlin-Ab-2027_9x16.mp4",
+  "thumb": "uebersicht/notl/notl-cb6fef8515-9x16.jpg?v=752388c7",
+  "paket": {
+   "name": "Berlin-ab-2027-Was-Rot-Gruen-Rot-teurer-macht-und-was-nicht-geht_Paket.zip",
+   "mb": "30",
+   "url": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-cb6fef8515-752388c7/Berlin-ab-2027-Was-Rot-Gruen-Rot-teurer-macht-und-was-nicht-geht_Paket.zip",
+   "ohne_videos": false
+  }
+ },
+ {
   "id": "notl-243e363e00-9x16",
   "gruppe": "243e363e00",
   "fassung": "a0f005e7",
