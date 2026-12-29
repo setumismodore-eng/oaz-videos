@@ -1,5 +1,28 @@
 [
  {
+  "id": "notl-86fc8e24a5-16x9",
+  "gruppe": "86fc8e24a5",
+  "fassung": "cd8d8cf6",
+  "werkzeug": "AUTO",
+  "form": "Infografik",
+  "marke": "blz",
+  "titel": "Rente nach 45 Jahren: Krankengeld soll ab 2029 nicht mehr zählen",
+  "teaser": "Ab 2029 sollen für die Rente nach 45 Jahren weniger Zeiten zählen. Was das am Beispiel einer Verkäuferin bedeutet und was noch offen ist.",
+  "quellen": "Deutsche Rentenversicherung Bund, Rentenupdate: Wer geht nach 45 Jahren vorzeitig abschlagsfrei in Rente?; Eigene Rechnung; Soester Anzeiger, Schweitzers Plan: Rente mit 63 soll bleiben – doch 27 Prozent der Berechtigten fallen raus; Deutsche Rentenversicherung, Altersrenten für langjährig und besonders langjährig Versicherte; Deutsche Rentenversicherung Bund, Rentenupdate: Rente für besonders langjährig Versicherte (Rentenzugang 2025); t-online, Rentenstreit: Koalition macht offenbar Fortschritte",
+  "format": "16x9",
+  "dauer": "1:40",
+  "datum": "29.12.2026",
+  "zeit": "18:24",
+  "video": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-86fc8e24a5-cd8d8cf6/BLZ_INFO_2026-12_Rente-Nach-45-Jahren_16x9.mp4",
+  "thumb": "uebersicht/notl/notl-86fc8e24a5-16x9.jpg?v=cd8d8cf6",
+  "paket": {
+   "name": "Rente-nach-45-Jahren-Krankengeld-soll-ab-2029-nicht-mehr-zaehlen_Paket.zip",
+   "mb": "30",
+   "url": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-86fc8e24a5-cd8d8cf6/Rente-nach-45-Jahren-Krankengeld-soll-ab-2029-nicht-mehr-zaehlen_Paket.zip",
+   "ohne_videos": false
+  }
+ },
+ {
   "id": "notl-ae4c06b576",
   "gruppe": "ae4c06b576",
   "fassung": "876ed58a",
