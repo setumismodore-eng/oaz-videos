@@ -1,5 +1,51 @@
 [
  {
+  "id": "notl-2c50c92c48-16x9",
+  "gruppe": "2c50c92c48",
+  "fassung": "815f090d",
+  "werkzeug": "AUTO",
+  "form": "Infografik",
+  "marke": "oaz",
+  "titel": "Über 220.000 Feuerwerkskörper in Berlin eingezogen, mehr als 109.000 davon F4: Bilanz der Silvesternacht",
+  "teaser": "Über 220.000 eingezogene Böller in Berlin, Tote und Verletzte, mehr als 3 Millionen Unterschriften: Die Bilanz der Silvesternacht in Zahlen.",
+  "quellen": "Senatsverwaltung für Inneres Berlin, Jahreswechsel 2025/2026: Einsatzkonzept mit Vorfeldmaßnahmen voll aufgegangen; Deutsches Ärzteblatt, Böller-Tote und Angriffe auf Einsatzkräfte zum Jahresstart; blaulichtmyk.de, Selbstgebaute Böller in Bielefeld: Zwei 18-Jährige sterben in der Silvesternacht; medienportal-grimma.de, LKA Sachsen warnt vor gefährlichem Feuerwerk zum Jahreswechsel; Berliner Zeitung, Ansturm auf Feuerwerk in Sachsen: „Torschlusspanik, dass bald Verbote kommen“; Gewerkschaft der Polizei Berlin, Petition Böllerverbot (innn.it); lokalklick.eu, Zoll Krefeld warnt vor gefährlichen Silvesterböllern",
+  "format": "16x9",
+  "dauer": "1:45",
+  "datum": "29.12.2026",
+  "zeit": "23:10",
+  "video": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-2c50c92c48-815f090d/OAZ_INFO_2026-12_Silvester-In-Zahlen_16x9.mp4",
+  "thumb": "uebersicht/notl/notl-2c50c92c48-16x9.jpg?v=815f090d",
+  "paket": {
+   "name": "Silvester-Bilanz-Verletzte-Tote-und-beschlagnahmte-Boeller-in-Zahlen_Paket.zip",
+   "mb": "24",
+   "url": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-2c50c92c48-815f090d/Silvester-Bilanz-Verletzte-Tote-und-beschlagnahmte-Boeller-in-Zahlen_Paket.zip",
+   "ohne_videos": false
+  }
+ },
+ {
+  "id": "notl-2c50c92c48-9x16",
+  "gruppe": "2c50c92c48",
+  "fassung": "815f090d",
+  "werkzeug": "AUTO",
+  "form": "Infografik",
+  "marke": "oaz",
+  "titel": "Über 220.000 Feuerwerkskörper in Berlin eingezogen, mehr als 109.000 davon F4: Bilanz der Silvesternacht",
+  "teaser": "Über 220.000 eingezogene Böller in Berlin, Tote und Verletzte, mehr als 3 Millionen Unterschriften: Die Bilanz der Silvesternacht in Zahlen.",
+  "quellen": "Senatsverwaltung für Inneres Berlin, Jahreswechsel 2025/2026: Einsatzkonzept mit Vorfeldmaßnahmen voll aufgegangen; Deutsches Ärzteblatt, Böller-Tote und Angriffe auf Einsatzkräfte zum Jahresstart; blaulichtmyk.de, Selbstgebaute Böller in Bielefeld: Zwei 18-Jährige sterben in der Silvesternacht; medienportal-grimma.de, LKA Sachsen warnt vor gefährlichem Feuerwerk zum Jahreswechsel; Berliner Zeitung, Ansturm auf Feuerwerk in Sachsen: „Torschlusspanik, dass bald Verbote kommen“; Gewerkschaft der Polizei Berlin, Petition Böllerverbot (innn.it); lokalklick.eu, Zoll Krefeld warnt vor gefährlichen Silvesterböllern",
+  "format": "9x16",
+  "dauer": "1:44",
+  "datum": "29.12.2026",
+  "zeit": "23:13",
+  "video": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-2c50c92c48-815f090d/OAZ_INFO_2026-12_Silvester-In-Zahlen_9x16.mp4",
+  "thumb": "uebersicht/notl/notl-2c50c92c48-9x16.jpg?v=815f090d",
+  "paket": {
+   "name": "Silvester-Bilanz-Verletzte-Tote-und-beschlagnahmte-Boeller-in-Zahlen_Paket.zip",
+   "mb": "24",
+   "url": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-2c50c92c48-815f090d/Silvester-Bilanz-Verletzte-Tote-und-beschlagnahmte-Boeller-in-Zahlen_Paket.zip",
+   "ohne_videos": false
+  }
+ },
+ {
   "id": "notl-a24c0062ed-16x9",
   "gruppe": "a24c0062ed",
   "fassung": "cbf204bd",
