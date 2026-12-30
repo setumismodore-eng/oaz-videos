@@ -1,5 +1,51 @@
 [
  {
+  "id": "notl-a8787955d6-16x9",
+  "gruppe": "a8787955d6",
+  "fassung": "519e8b08",
+  "werkzeug": "AUTO",
+  "form": "Infografik",
+  "marke": "blz",
+  "titel": "Apotheken-Zuzahlung steigt ab 2027: mindestens 7,50 statt 5 Euro, höchstens 15 statt 10 Euro",
+  "teaser": "Ab 1. Januar 2027 zahlen Versicherte pro Packung mindestens 7,50 statt 5 Euro dazu, höchstens 15 statt 10 Euro. Die BLZ erklärt die Änderungen.",
+  "quellen": "",
+  "format": "16x9",
+  "dauer": "1:39",
+  "datum": "30.12.2026",
+  "zeit": "12:18",
+  "video": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-a8787955d6-519e8b08/BLZ_INFO_2026-12_Apotheken-2027_16x9.mp4",
+  "thumb": "uebersicht/notl/notl-a8787955d6-16x9.jpg?v=519e8b08",
+  "paket": {
+   "name": "Apotheken-2027-Zuzahlung-steigt-um-bis-zu-50-Prozent_Paket.zip",
+   "mb": "30",
+   "url": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-a8787955d6-519e8b08/Apotheken-2027-Zuzahlung-steigt-um-bis-zu-50-Prozent_Paket.zip",
+   "ohne_videos": false
+  }
+ },
+ {
+  "id": "notl-a8787955d6-9x16",
+  "gruppe": "a8787955d6",
+  "fassung": "519e8b08",
+  "werkzeug": "AUTO",
+  "form": "Infografik",
+  "marke": "blz",
+  "titel": "Apotheken-Zuzahlung steigt ab 2027: mindestens 7,50 statt 5 Euro, höchstens 15 statt 10 Euro",
+  "teaser": "Ab 1. Januar 2027 zahlen Versicherte pro Packung mindestens 7,50 statt 5 Euro dazu, höchstens 15 statt 10 Euro. Die BLZ erklärt die Änderungen.",
+  "quellen": "",
+  "format": "9x16",
+  "dauer": "1:37",
+  "datum": "30.12.2026",
+  "zeit": "12:21",
+  "video": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-a8787955d6-519e8b08/BLZ_INFO_2026-12_Apotheken-2027_9x16.mp4",
+  "thumb": "uebersicht/notl/notl-a8787955d6-9x16.jpg?v=519e8b08",
+  "paket": {
+   "name": "Apotheken-2027-Zuzahlung-steigt-um-bis-zu-50-Prozent_Paket.zip",
+   "mb": "30",
+   "url": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-a8787955d6-519e8b08/Apotheken-2027-Zuzahlung-steigt-um-bis-zu-50-Prozent_Paket.zip",
+   "ohne_videos": false
+  }
+ },
+ {
   "id": "notl-2c50c92c48-16x9",
   "gruppe": "2c50c92c48",
   "fassung": "815f090d",
