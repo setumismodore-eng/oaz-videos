@@ -1,5 +1,28 @@
 [
  {
+  "id": "notl-b7b1d58ec5-16x9",
+  "gruppe": "b7b1d58ec5",
+  "fassung": "665af428",
+  "werkzeug": "AUTO",
+  "form": "Infografik",
+  "marke": "oaz",
+  "titel": "Wohnimmobilien 0,3 Prozent billiger als vor einem Jahr – Metropolen mit den stärksten Rückgängen",
+  "teaser": "Destatis: Wohnimmobilien sind 0,3 Prozent billiger als vor einem Jahr, am stärksten fallen die Preise in den 7 Metropolen.",
+  "quellen": "Statistisches Bundesamt (Destatis), Pressemitteilung Nr. 457: Preise für Wohnimmobilien im 3. Quartal 2026: -0,3 % zum Vorjahresquartal",
+  "format": "16x9",
+  "dauer": "1:26",
+  "datum": "30.12.2026",
+  "zeit": "16:16",
+  "video": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-b7b1d58ec5-665af428/OAZ_INFO_2026-12_Wohnimmobilien-In-Deutschland_16x9.mp4",
+  "thumb": "uebersicht/notl/notl-b7b1d58ec5-16x9.jpg?v=665af428",
+  "paket": {
+   "name": "Wohnimmobilien-Preise-fallen-in-Grossstaedten-steigen-auf-dem-Land_Paket.zip",
+   "mb": "5",
+   "url": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-b7b1d58ec5-665af428/Wohnimmobilien-Preise-fallen-in-Grossstaedten-steigen-auf-dem-Land_Paket.zip",
+   "ohne_videos": false
+  }
+ },
+ {
   "id": "notl-868e1277d7-16x9",
   "gruppe": "868e1277d7",
   "fassung": "52ca627d",
