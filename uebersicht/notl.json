@@ -1,5 +1,51 @@
 [
  {
+  "id": "notl-a24c0062ed-16x9",
+  "gruppe": "a24c0062ed",
+  "fassung": "0bde4c88",
+  "werkzeug": "AUTO",
+  "form": "Infografik",
+  "marke": "oaz",
+  "titel": "Feuerwerk: 192 Millionen Euro Umsatz zum Jahreswechsel 2025/2026, 5 Millionen weniger als 2024",
+  "teaser": "Der Verband meldet 192 Millionen Euro Feuerwerksumsatz, 5 Millionen weniger als 2024. Batterien haben laut VPI mehr als 50 Prozent Marktanteil.",
+  "quellen": "Verband der pyrotechnischen Industrie (VPI), Silvesterfeuerwerk: Umsatz auf hohem Niveau; Verband der pyrotechnischen Industrie (VPI), Silvesterfeuerwerk verzeichnet historischen Umsatz; Verband der pyrotechnischen Industrie (VPI); Berliner Zeitung, Ansturm auf Feuerwerk in Sachsen: „Torschlusspanik, dass bald Verbote kommen“",
+  "format": "16x9",
+  "dauer": "1:12",
+  "datum": "29.12.2026",
+  "zeit": "23:02",
+  "video": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-a24c0062ed-0bde4c88/OAZ_INFO_2026-12_Feuerwerksbranche_16x9.mp4",
+  "thumb": "uebersicht/notl/notl-a24c0062ed-16x9.jpg?v=0bde4c88",
+  "paket": {
+   "name": "Feuerwerksbranche-192-Millionen-Euro-Umsatz-und-Trend-zur-Batterie_Paket.zip",
+   "mb": "25",
+   "url": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-a24c0062ed-0bde4c88/Feuerwerksbranche-192-Millionen-Euro-Umsatz-und-Trend-zur-Batterie_Paket.zip",
+   "ohne_videos": false
+  }
+ },
+ {
+  "id": "notl-a24c0062ed-9x16",
+  "gruppe": "a24c0062ed",
+  "fassung": "0bde4c88",
+  "werkzeug": "AUTO",
+  "form": "Infografik",
+  "marke": "oaz",
+  "titel": "Feuerwerk: 192 Millionen Euro Umsatz zum Jahreswechsel 2025/2026, 5 Millionen weniger als 2024",
+  "teaser": "Der Verband meldet 192 Millionen Euro Feuerwerksumsatz, 5 Millionen weniger als 2024. Batterien haben laut VPI mehr als 50 Prozent Marktanteil.",
+  "quellen": "Verband der pyrotechnischen Industrie (VPI), Silvesterfeuerwerk: Umsatz auf hohem Niveau; Verband der pyrotechnischen Industrie (VPI), Silvesterfeuerwerk verzeichnet historischen Umsatz; Verband der pyrotechnischen Industrie (VPI); Berliner Zeitung, Ansturm auf Feuerwerk in Sachsen: „Torschlusspanik, dass bald Verbote kommen“",
+  "format": "9x16",
+  "dauer": "1:10",
+  "datum": "29.12.2026",
+  "zeit": "23:19",
+  "video": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-a24c0062ed-0bde4c88/OAZ_INFO_2026-12_Feuerwerksbranche_9x16.mp4",
+  "thumb": "uebersicht/notl/notl-a24c0062ed-9x16.jpg?v=0bde4c88",
+  "paket": {
+   "name": "Feuerwerksbranche-192-Millionen-Euro-Umsatz-und-Trend-zur-Batterie_Paket.zip",
+   "mb": "25",
+   "url": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-a24c0062ed-0bde4c88/Feuerwerksbranche-192-Millionen-Euro-Umsatz-und-Trend-zur-Batterie_Paket.zip",
+   "ohne_videos": false
+  }
+ },
+ {
   "id": "notl-21146db005-16x9",
   "gruppe": "21146db005",
   "fassung": "a23e6add",
@@ -134,29 +180,6 @@
    "name": "Silvester-Bilanz-Verletzte-Tote-und-beschlagnahmte-Boeller-in-Zahlen_Paket.zip",
    "mb": "24",
    "url": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-2c50c92c48-815f090d/Silvester-Bilanz-Verletzte-Tote-und-beschlagnahmte-Boeller-in-Zahlen_Paket.zip",
-   "ohne_videos": false
-  }
- },
- {
-  "id": "notl-a24c0062ed-16x9",
-  "gruppe": "a24c0062ed",
-  "fassung": "cbf204bd",
-  "werkzeug": "AUTO",
-  "form": "Infografik",
-  "marke": "oaz",
-  "titel": "Feuerwerk: 192 Millionen Euro Umsatz zum Jahreswechsel 2025/2026, 5 Millionen weniger als 2024",
-  "teaser": "Der Verband meldet 192 Millionen Euro Feuerwerksumsatz, 5 Millionen weniger als 2024. Batterien haben laut VPI mehr als 50 Prozent Marktanteil.",
-  "quellen": "Verband der pyrotechnischen Industrie (VPI), Silvesterfeuerwerk: Umsatz auf hohem Niveau; Verband der pyrotechnischen Industrie (VPI), Silvesterfeuerwerk verzeichnet historischen Umsatz; Verband der pyrotechnischen Industrie (VPI); Berliner Zeitung, Ansturm auf Feuerwerk in Sachsen: „Torschlusspanik, dass bald Verbote kommen“",
-  "format": "16x9",
-  "dauer": "1:12",
-  "datum": "29.12.2026",
-  "zeit": "23:02",
-  "video": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-a24c0062ed-cbf204bd/OAZ_INFO_2026-12_Feuerwerksbranche_16x9.mp4",
-  "thumb": "uebersicht/notl/notl-a24c0062ed-16x9.jpg?v=cbf204bd",
-  "paket": {
-   "name": "Feuerwerksbranche-192-Millionen-Euro-Umsatz-und-Trend-zur-Batterie_Paket.zip",
-   "mb": "14",
-   "url": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-a24c0062ed-cbf204bd/Feuerwerksbranche-192-Millionen-Euro-Umsatz-und-Trend-zur-Batterie_Paket.zip",
    "ohne_videos": false
   }
  },
