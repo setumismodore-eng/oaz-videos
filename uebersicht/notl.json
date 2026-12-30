@@ -1,5 +1,51 @@
 [
  {
+  "id": "notl-21146db005-16x9",
+  "gruppe": "21146db005",
+  "fassung": "a23e6add",
+  "werkzeug": "AUTO",
+  "form": "Infografik",
+  "marke": "oaz",
+  "titel": "Gaspreis: 30 bis 32 Prozent Steuern und Abgaben, neue Gasreserve-Umlage ab Oktober 2027 geplant",
+  "teaser": "Knapp ein Drittel des Gaspreises sind Steuern und Abgaben, ab Oktober 2027 könnte eine neue Umlage für die Gasreserve hinzukommen.",
+  "quellen": "BDEW, BDEW-Gaspreisanalyse Herbst 2026; Umweltbundesamt, Der nationale Emissionshandel; ganter-energie.de, Gaspreis pro kWh; Bundestag, Gesetzentwurf der Bundesregierung, Drucksache 21/9575; Bundesregierung, Abschaffung der Gasspeicherumlage; Eigene Rechnung auf Basis des Gesetzentwurfs der Bundesregierung",
+  "format": "16x9",
+  "dauer": "1:19",
+  "datum": "30.12.2026",
+  "zeit": "12:37",
+  "video": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-21146db005-a23e6add/OAZ_INFO_2026-12_Gaspreis_16x9.mp4",
+  "thumb": "uebersicht/notl/notl-21146db005-16x9.jpg?v=a23e6add",
+  "paket": {
+   "name": "Gaspreis-Was-von-der-Endkundenrechnung-beim-Staat-landet_Paket.zip",
+   "mb": "18",
+   "url": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-21146db005-a23e6add/Gaspreis-Was-von-der-Endkundenrechnung-beim-Staat-landet_Paket.zip",
+   "ohne_videos": false
+  }
+ },
+ {
+  "id": "notl-21146db005-9x16",
+  "gruppe": "21146db005",
+  "fassung": "a23e6add",
+  "werkzeug": "AUTO",
+  "form": "Infografik",
+  "marke": "oaz",
+  "titel": "Gaspreis: 30 bis 32 Prozent Steuern und Abgaben, neue Gasreserve-Umlage ab Oktober 2027 geplant",
+  "teaser": "Knapp ein Drittel des Gaspreises sind Steuern und Abgaben, ab Oktober 2027 könnte eine neue Umlage für die Gasreserve hinzukommen.",
+  "quellen": "BDEW, BDEW-Gaspreisanalyse Herbst 2026; Umweltbundesamt, Der nationale Emissionshandel; ganter-energie.de, Gaspreis pro kWh; Bundestag, Gesetzentwurf der Bundesregierung, Drucksache 21/9575; Bundesregierung, Abschaffung der Gasspeicherumlage; Eigene Rechnung auf Basis des Gesetzentwurfs der Bundesregierung",
+  "format": "9x16",
+  "dauer": "1:17",
+  "datum": "30.12.2026",
+  "zeit": "12:38",
+  "video": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-21146db005-a23e6add/OAZ_INFO_2026-12_Gaspreis-Im-Detail_9x16.mp4",
+  "thumb": "uebersicht/notl/notl-21146db005-9x16.jpg?v=a23e6add",
+  "paket": {
+   "name": "Gaspreis-Was-von-der-Endkundenrechnung-beim-Staat-landet_Paket.zip",
+   "mb": "18",
+   "url": "https://github.com/setumismodore-eng/oaz-videos/releases/download/video-21146db005-a23e6add/Gaspreis-Was-von-der-Endkundenrechnung-beim-Staat-landet_Paket.zip",
+   "ohne_videos": false
+  }
+ },
+ {
   "id": "notl-a8787955d6-16x9",
   "gruppe": "a8787955d6",
   "fassung": "519e8b08",
